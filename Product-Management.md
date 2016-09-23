@@ -18,35 +18,35 @@ En accord avec le critère "Valuable" et dans la mesure du possible, nous évito
 
 ## Colonnes
 
-- *Backlog* : stories non finalisées, avec en général un identifiant et un titre
-- *Ready 4 Dev.* : stories prêtes à être implémentées
-- *Doing* : stories en cours de développement
-- *Tech. Review* : stories développées, en attente de revue de code
-- *Func. Validation* : stories à valider par l'équipe PO (Benjamin, Nathalie, Sophie)
-- *Ready 4 Prod.* : stories validées et prêtes à être mises en production
+- **Backlog** : stories non finalisées, avec en général un identifiant et un titre
+- **Ready 4 Dev.** : stories prêtes à être implémentées
+- **Doing** : stories en cours de développement
+- **Tech. Review** : stories développées, en attente de revue de code
+- **Func. Validation** : stories à valider par l'équipe PO (Benjamin, Nathalie, Sophie)
+- **Ready 4 Prod.** : stories validées et prêtes à être mises en production
 
 ## Definition(s) of Done
 
-- *Backlog -> Ready 4 Dev.* :
+- **Backlog -> Ready 4 Dev.** :
   * la story possède un identifiant unique, un titre
   * les critères d'acceptation de la story sont définis et compris
   * la story est priorisée
   * la story a été discutée avec les développeurs et acceptée par eux
   * tous les éléments pour l'implémenter sont connus et disponibles
-- *Ready 4 Dev. -> Doing* :
+- **Ready 4 Dev. -> Doing** :
   * la story est assignée à un (au moins) développeur
-- *Doing -> Tech. Review* :
+- **Doing -> Tech. Review** :
   * la story est assignée à un relecteur (développeur autre que celui ayant fait le dev)
   * la fonctionnalité est implémentée
   * la story est testée automatiquement (TU, TI, TA)
   * le build est OK
   * la branche sur laquelle est développée la story est déployée (sur http://xxx-yyy-zzz.pix.beta.gouv.fr)
   * une PR (GitHub) a été ouverte
-- *Tech. Review -> Func. Validation* :
+- **Tech. Review -> Func. Validation** :
   * les devs associées à la story ont été revu
   * les remarques ont été discutées et/ou prises en compte
   * la PR a été mergée et la branche supprimée
   * la story a été déployée (sur http://development.pix.beta.gouv.fr)
-- *Func. Validation -> Ready 4 Prod.* :
+- **Func. Validation -> Ready 4 Prod.** :
   * tous les critères d'acceptation sont validés
   * tous les bugs remontés (et acceptés par l'équipe) ont été pris en compte
