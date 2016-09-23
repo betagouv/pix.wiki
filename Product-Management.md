@@ -4,7 +4,7 @@ Le pilotage du projet se fait principalement dans un [board Trello](https://trel
 
 Chaque besoin ou fonctionnalité est défini et spécifié au format User Story (US).
 
-Nous nous efforçons de formaliser les stories en respectant les critères INVEST :
+Nous nous efforçons de formaliser les stories en respectant les critères [INVEST](https://en.wikipedia.org/wiki/INVEST_(mnemonic)) :
 
 - Independant
 - Negotiable
