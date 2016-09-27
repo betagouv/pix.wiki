@@ -1,8 +1,12 @@
 # Nommage des BSR (boyscout rule)
 
-branche : bsr-cleanup-heroku
+## branche
 
-PR : BSR : Cleanup Heroku
+bsr-cleanup-heroku
+
+## PR
+
+BSR : Cleanup Heroku
 
 # Nommage des mises à jour techniques
 
