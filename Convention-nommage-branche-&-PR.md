@@ -20,12 +20,20 @@ TECH : Upgrade Ember to 2.8
 
 # Nommage des story
 
-branche : XX-description-story
+## branche
 
-PR : US-XX : description story
+XX-description-story
+
+## PR
+
+US-XX : description story
 
 # Nommage d'une story de design
 
-branche : design-home-page
+## branche
 
-PR : DESIGN : home page
+design-home-page
+
+## PR
+
+DESIGN : home page
