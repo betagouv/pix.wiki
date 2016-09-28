@@ -18,6 +18,9 @@ En accord avec le critère "Valuable" et dans la mesure du possible, nous évito
 
 ## Colonnes
 
+- **To be discussed** : idées / notes / sujets / fonctionnalités à discuter et creuser
+- **Declared** : idées ou fonctionnalités converties en stories (non finalisées)
+- **Defined** : stories pouvant être présentées et discutées avec les développeurs
 - **Backlog** : stories non finalisées, avec en général un identifiant et un titre
 - **Ready 4 Dev.** : stories prêtes à être implémentées
 - **Doing** : stories en cours de développement
