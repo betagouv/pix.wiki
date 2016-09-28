@@ -30,26 +30,31 @@ En accord avec le critère "Valuable" et dans la mesure du possible, nous évito
 
 ## Definition(s) of Done
 
-- **Backlog -> Ready 4 Dev.** :
-  * la story possède un identifiant unique, un titre
-  * les critères d'acceptation de la story sont définis et compris
-  * la story est priorisée
-  * la story a été discutée avec les développeurs et acceptée par eux
-  * tous les éléments pour l'implémenter sont connus et disponibles
-- **Ready 4 Dev. -> Doing** :
+- **To be discussed** ➞ **Declared** :
+  * l'idée ou la fonctionnalité à l'origine de la story a été débattue entre experts métier
+  * la story possède un titre au format "ETQ <role> JV <action>"
+- **Declared** ➞ **Defined** :
+  * la story possède, en plus de son titre, une description suffisante & nécessaire pour les devs
+  * si besoin, les PJ, documents, informations sont rattachés à la story
+  * les critères d'acceptation de la story sont définis (au moins une première version)
+- **Defined** ➞ **Ready 4 Dev.** :
+  * la story est priorisée dans le pipe des devs à démarrer prochainement
+  * la story a été présentée et discutée avec les développeurs et est acceptée par eux
+  * tous les éléments pour l'implémenter sont connus et disponibles (ex : Web Services)
+- **Ready 4 Dev. ➞ Doing** :
   * la story est assignée à un (au moins) développeur
-- **Doing -> Tech. Review** :
+- **Doing ➞ Tech. Review** :
   * la story est assignée à un relecteur (développeur autre que celui ayant fait le dev)
   * la fonctionnalité est implémentée
   * la story est testée automatiquement (TU, TI, TA)
   * le build est OK
   * la branche sur laquelle est développée la story est déployée (sur http://xxx-yyy-zzz.pix.beta.gouv.fr)
   * une PR (GitHub) a été ouverte
-- **Tech. Review -> Func. Validation** :
+- **Tech. Review ➞ Func. Validation** :
   * les devs associées à la story ont été revu
   * les remarques ont été discutées et/ou prises en compte
   * la PR a été mergée et la branche supprimée
   * la story a été déployée (sur http://development.pix.beta.gouv.fr)
-- **Func. Validation -> Ready 4 Prod.** :
+- **Func. Validation ➞ Ready 4 Prod.** :
   * tous les critères d'acceptation sont validés
   * tous les bugs remontés (et acceptés par l'équipe) ont été pris en compte
