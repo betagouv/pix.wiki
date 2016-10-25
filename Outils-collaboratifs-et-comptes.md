@@ -38,7 +38,7 @@ Pour l'utiliser, il faut demander l'accès à l'un des membres de l'équipe.
 Airtable
 --------
 
-Airtable est un outil de gestions des données. Il s'agit d'un croisement heureux et réussi entre Google Spreadsheet, PostgreSQL et un CMS data-driven de bonne facture (ex : prismic.io).
+[Airtable](https://airtable.com/product) est un outil de gestions des données. Il s'agit d'un croisement heureux et réussi entre Google Spreadsheet, PostgreSQL et un CMS data-driven de bonne facture (ex : prismic.io).
 
 Nous l'utilisons dans le projet comme brique de gestion du référentiel des tests & épreuves.
 
