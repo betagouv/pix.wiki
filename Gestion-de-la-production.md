@@ -18,21 +18,21 @@ Dans le cas de PIX :
 
 ### Exemple
 
-Par exemple, la version 1.0.0 correspond à la version livrée à la fin de l'itération #1.
- 
-Peu de temps après, au début de l'itération #2, nous nous sommes rendus compte qu'il fallait très rapidement livrer la fonctionnalité "Responsive Web Design".
+> Par exemple, la version 1.0.0 correspond à la version livrée à la fin de l'itération #1.
+>  
+> Peu de temps après, au début de l'itération #2, nous nous sommes rendus compte qu'il fallait très rapidement livrer la fonctionnalité "Responsive Web Design".
 
-Tous ensemble, nous avons estimé que cette fonctionnalité ne pouvait pas attendre la fin de l'itération (une itération sur PIX équivalent à 2 semaines) et la livraison de la version 2.0.0.
- 
-Nous avons alors livré en production la version 1.1.0.
- 
-Il s'avère que suite à cette livraison, nous avons introduit une régression, à corriger de toute urgence (l'inscription à la communauté des bêta-testeurs de PIX).
- 
-Nous avons alors livré en production la version 1.1.1.
+> Tous ensemble, nous avons estimé que cette fonctionnalité ne pouvait pas attendre la fin de l'itération (une itération sur PIX équivalent à 2 semaines) et la livraison de la version 2.0.0.
+>  
+> Nous avons alors livré en production la version 1.1.0.
+>  
+> Il s'avère que suite à cette livraison, nous avons introduit une régression, à corriger de toute urgence (l'inscription à la communauté des bêta-testeurs de PIX).
+>  
+> Nous avons alors livré en production la version 1.1.1.
 
-La fin de l'itération #2 s'est déroulée sans encombre ni urgence.
+> La fin de l'itération #2 s'est déroulée sans encombre ni urgence.
 
-Nous avons alors livré en production la version 2.0.0.
+> Nous avons alors livré en production la version 2.0.0.
 
 Suivi des modifications
 -----------------------
@@ -72,7 +72,7 @@ Pour pouvoir livrer en production, vous devez au préalable :
 
 - disposer des droits d'écriture sur le repository GitHub [SGMAP/pix-live](https://github.com/sgmap/pix-live)
 - avoir autorisé votre clé SSH publique sur le serveur PIX
-- avoir déclaré votre clé SSH publique dans l'application Dokku (laquelle tourne sur le serveur PIX) qui gère le parc applicatif PIX
+- avoir déclaré votre clé SSH publique dans l'application Dokku (qui sur le serveur PIX) qui gère le parc applicatif PIX
 - être situé à la racine du projet
 - être positionné sur la branche `master` à jour
 - avoir les sources de la branche `gh-pages` à jour 
