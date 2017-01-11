@@ -1,6 +1,6 @@
 ## General
 * [Accueil](Accueil)
-* [Product backlog](Product-Bakclog)
+* [Product Backlog](Product-Backlog)
 * [Outils & comptes](Outils-&-comptes)
 
 ## Build
