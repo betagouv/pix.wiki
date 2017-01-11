@@ -4,9 +4,11 @@
 * [Outils & comptes](Outils-&-comptes)
 
 ## Build
-* [IDE](IDE)
 * [Conventions de nommage](Conventions-de-nommage)
+* [Tests](Tests)
+* [Débogage](Debogage)
+* [Éditeurs de code](Editeurs-de-code)
 
 ## Run
 * [Environnements](Environnements)
-* [Livraison & déploiement](Livraison-et-deploiement)
+* [Procédure de livraison](Livraison-et-deploiement)
