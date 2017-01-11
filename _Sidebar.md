@@ -11,4 +11,4 @@
 
 ## Run
 * [Environnements](Environnements)
-* [Procédure de livraison](Livraison-et-deploiement)
+* [Mise en production](Mise-en-production)
