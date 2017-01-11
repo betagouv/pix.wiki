@@ -1,7 +1,7 @@
 ## General
 * [Accueil](Accueil)
 * [Outils & comptes](Outils-&-comptes)
-* [Trello & Kanban](Trello-&-Kanban)
+* [Product backlog](Product-Bakclog)
 
 ## Build
 * [IDE](IDE)
