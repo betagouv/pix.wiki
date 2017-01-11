@@ -1,6 +1,3 @@
-
-:warning: Si la PR n'est pas prête pour la relecture, précéder la description de la PR par [WIP] :warning:
-
 # Nommage des BSR (boyscout rule)
 
 ## branche
