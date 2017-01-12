@@ -1,4 +1,4 @@
-**1/** À la racine du projet (`~`), et depuis la branche `dev`, exécuter la commande NPM `release-prepare`:
+**1/** À la racine du projet (`~`), depuis la branche `dev`, exécuter la commande NPM `release-prepare`:
 
 ```
 $ npm run release:prepare
