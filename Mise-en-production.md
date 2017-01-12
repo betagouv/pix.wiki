@@ -6,6 +6,8 @@ $ npm run release:prepare
 
 Cette commande récupère toutes les modifications sur la branche `dev`, créée une nouvelle branche de release (ex : "release-4.0.0") et se place dessus.
 
+---
+
 **2/** Éditer le fichier ~/CHANGELOG.md pour ajouter la nouvelle section correspondant aux modifications de code embarquées dans la release, comme dans l'exemple ci-desous :
 
 ```
@@ -17,6 +19,8 @@ Cette commande récupère toutes les modifications sur la branche `dev`, créée
 - [#219](https://github.com/sgmap/pix/pull/219) [DOC] Mise à jour de la procédure d'installation dans le README
 ```
 
+---
+
 **3/** Exécuter la commande NPM `release-perform` : 
  
 ```
@@ -25,6 +29,8 @@ $ npm run release:perform
 
 Cette commande pousse les modifications apportées au fichier CHANGELOG (et seulement lui) sur la branche de release. Elle peut être exécutée plusieurs fois de suite si nécessaire.
 
+---
+
 **4/** Exécuter la commande NPM `release-publish` : 
  
 ```
@@ -32,5 +38,7 @@ $ npm run release:publish
 ```
 
 Cette commande merge la branche `dev` sur `master` et taggue (cf. tags GitHub) la version livrée.
+
+---
 
 **5/** Mettre à jour le numéro de version (via une PR).
