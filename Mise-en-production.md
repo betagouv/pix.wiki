@@ -1,1 +1,36 @@
-dede
+**1/** À la racine du projet (`~`), et depuis la branche `dev`, exécuter la commande NPM `release-prepare`:
+
+```
+$ npm run release:prepare
+```
+
+Cette commande récupère toutes les modifications sur la branche `dev`, créée une nouvelle branche de release (ex : "release-4.0.0") et se place dessus.
+
+**2/** Éditer le fichier ~/CHANGELOG.md pour ajouter la nouvelle section correspondant aux modifications de code embarquées dans la release, comme dans l'exemple ci-desous :
+
+```
+## 3.0.0 (03/01/2017)
+
+- [#214](https://github.com/sgmap/pix/pull/214) [FEATURE] Affichage du libellé "Correction automatique en cours de développement ;)" dans l'écran de fin d'un test 
+- [#213](https://github.com/sgmap/pix/pull/213) [FEATURE] Validation d'une épreuve d'un test adaptatif 
+- [#208](https://github.com/sgmap/pix/pull/208) [FEATURE] Ajout de la validation automatique des questions de type QROCm-depsco 
+- [#219](https://github.com/sgmap/pix/pull/219) [DOC] Mise à jour de la procédure d'installation dans le README
+```
+
+**3/** Exécuter la commande NPM `release-perform` : 
+ 
+```
+$ npm run release:perform
+```
+
+Cette commande pousse les modifications apportées au fichier CHANGELOG (et seulement lui) sur la branche de release. Elle peut être exécutée plusieurs fois de suite si nécessaire.
+
+**4/** Exécuter la commande NPM `release-publish` : 
+ 
+```
+$ npm run release:publish
+```
+
+Cette commande merge la branche `dev` sur `master` et taggue (cf. tags GitHub) la version livrée.
+
+**5/** Mettre à jour le numéro de version (via une PR).
