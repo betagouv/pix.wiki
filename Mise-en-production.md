@@ -1,3 +1,13 @@
+## Avant-propos
+
+La mise en production d'une nouvelle version de l'application se veut simple, rapide et sécurisée.
+
+Elle se résume à exécuter 3 commandes NPM dédiées, et éditer le fichier CHANGELOG.
+
+Par ailleurs, de nombreux garde-fous peuplent les scripts de livraison, afin de limiter les risques d'erreur lors de la procédure de mise en production.
+
+## 5 étapes
+
 **1/** À la racine du projet (`~`), depuis la branche `dev`, exécuter la commande NPM `release-prepare`:
 
 ```
@@ -41,4 +51,4 @@ Cette commande merge la branche `dev` sur `master` et taggue (cf. tags GitHub) l
 
 ---
 
-**5/** Mettre à jour le numéro de version (via une PR).
+**5/** Vérifier que l'application est bien déployée et opérationnelle, puis mettre à jour le numéro de version (via une PR).
