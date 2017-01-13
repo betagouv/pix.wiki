@@ -31,7 +31,7 @@ Pour l'utiliser, il faut au préalable avoir un compte Trello, puis demander à 
 Google Drive
 ------------
 
-Nous disposons d'un [espace de partage des documents](https://drive.google.com/drive/u/0/folders/0Bz-8ew5IpSzWdm1zbGpkUWVqSVE) (privé) sur Google Drive.
+Nous disposons d'un [espace de partage des documents](https://drive.google.com/open?id=0Bz-8ew5IpSzWdm1zbGpkUWVqSVE) (privé) sur Google Drive.
 
 Pour l'utiliser, il faut demander l'accès à l'un des membres de l'équipe.
 
