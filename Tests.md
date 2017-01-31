@@ -33,7 +33,50 @@ Ember.js permet de concevoir 3 types de tests :
 
 ### Tests d'acceptation
 
+```javascript
+/* On déclare explicitement les imports (même pour Mocha) pour faciliter la vie des IDE / Linters */
+import { describe, it, beforeEach, afterEach } from 'mocha';
+import { expect } from 'chai';
+import startApp from '../helpers/start-app';
+import destroyApp from '../helpers/destroy-app';
 
+/* Définition des méthodes utiles, si besoin */
+function assertDisplayedUrl(actualUrl, expectedUrl) {
+  expect(actualUrl).to.equal(expectedUrl);
+}
+
+/* Définition des constantes, si besoin */
+const INDEX_PAGE_URL = '/';
+
+/* Description de la suite de tests */
+describe('Acceptance | a1 - Accéder à la plateforme pour démarrer un test', function () {
+
+  /**/ 
+  let application;
+
+  beforeEach(function () {
+    application = startApp();
+    visit(INDEX_PAGE_URL);
+  });
+
+  afterEach(function () {
+    destroyApp(application);
+  });
+
+  it('a1.0 peut visiter /', function () {
+    assertDisplayedUrl(currentURL(), INDEX_PAGE_URL) {
+  });
+
+  it('a1.1 la landing page contient un pitch de présentation', function () {
+    expect(findWithAssert('.first-page-hero__main-value-prop').text()).to.contains('Développez vos compétences numériques');
+  });
+
+  it('a1.2 Sur la landing page, un lien pointant vers la page projet est présent dans les valeurs pix', function(){
+    findWithAssert('.first-page-about a[href="/projet"]');
+  });
+
+});
+```
 
 Pix-API
 -------
