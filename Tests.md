@@ -1,21 +1,31 @@
 Pix-Live
 --------
 
-### Outillage et dépendances
+### Framework de tests
 
 Le framework de test par défaut proposé par Ember.js est QUnit.
 
-Nous estimons que ce framework est aujourd'hui dépassé et en retard en termes de communauté, fonctionnalités, intégrations et dynamisme, par rapport à d'autres frameworks tels que Jasmine ou Mocha. C'est pourquoi nous avons fait le choix de le remplacer par ce dernier, considéré comme la référence dans l'écosystème JS depuis plusieurs années déjà (!). 
+Nous estimons que ce framework est aujourd'hui dépassé et en retard en termes de communauté, fonctionnalités, intégrations support et évolution, par rapport à d'autres frameworks tels que Jasmine ou [Mocha](https://mochajs.org). C'est pourquoi nous avons fait le choix de le remplacer par ce dernier, considéré comme la référence dans l'écosystème JS depuis plusieurs années (un exploit dans le monde JS!).
 
+Le remplacement de QUnit par Mocha s'est faite grâce au plugin [ember-cli-mocha](https://github.com/ember-cli/ember-cli-mocha/).
 
+### Exécuter les tests
+
+L'exécution des tests se fait via la commande `ember test` (ou `ember t`). Il est possible de rejouer automatiquement les tests à chaque changement via la commande `ember test --serve`.
+
+Il est possible de jouer directement les tests (sans passer par `ember test`) lorsque l'application est lancée (via `ember serve` ou `ember s`). Pour ce faire, il faut accéder à l'URL [http://localhost:4200/tests](http://localhost:4200/tests).
+
+Pour lancer un sous-ensemble défini de tests, on peut utiliser l'option `--filter`, par exemple : `ember test --filter="assessments"`.
+
+Le filtrage peut se faire aussi directement au niveau des tests (plutôt que du CLI), grâce aux options Mocha [skip et only](https://mochajs.org/#inclusive-tests).
 
 ### Typologies de tests
 
 Ember.js permet de concevoir 3 types de tests :
 
-* unitaires : pour tout ce qui est computed properties, serializers, adapters, helpers, services
-* intégration : pour vérifier le rendu et le comportement d'un composant
-* acceptance : pour jouer des scénarios end-to-end (E2E) dans des conditions au plus proches du réel
+* [unitaires](https://guides.emberjs.com/v2.11.0/testing/#toc_unit-tests) : pour tout ce qui est computed properties, serializers, adapters, helpers, services
+* [intégration](https://guides.emberjs.com/v2.11.0/testing/#toc_integration-tests) : pour vérifier le rendu et le comportement d'un composant
+* [acceptance](https://guides.emberjs.com/v2.11.0/testing/#toc_acceptance-tests) : pour jouer des scénarios end-to-end (E2E) dans des conditions au plus proches du réel
 
 ### Tests unitaires
 
