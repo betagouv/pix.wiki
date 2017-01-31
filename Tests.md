@@ -1,6 +1,14 @@
 Pix-Live
 --------
 
+### Outillage et dépendances
+
+Le framework de test par défaut proposé par Ember.js est QUnit.
+
+Nous estimons que ce framework est aujourd'hui dépassé et en retard en termes de communauté, fonctionnalités, intégrations et dynamisme, par rapport à d'autres frameworks tels que Jasmine ou Mocha. C'est pourquoi nous avons fait le choix de le remplacer par ce dernier, considéré comme la référence dans l'écosystème JS depuis plusieurs années déjà (!). 
+
+
+
 ### Typologies de tests
 
 Ember.js permet de concevoir 3 types de tests :
