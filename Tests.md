@@ -47,20 +47,28 @@ function assertDisplayedUrl(actualUrl, expectedUrl) {
 
 /* Définition des constantes, si besoin */
 const INDEX_PAGE_URL = '/';
+const INDEX_LANDING_TEXT_SELECTOR = '.first-page-hero__main-value-prop';
 
 /* Description de la suite de tests */
 describe('Acceptance | a1 - Accéder à la plateforme pour démarrer un test', function () {
 
-  /**/ 
+  /* Déclaration de l'instance de l'application qui sera lancée lors des tests */ 
   let application;
 
+  /* Initialisation de l'application, de préférence dans un forEach pour avoir des tests le plus indépendants */
   beforeEach(function () {
     application = startApp();
-    visit(INDEX_PAGE_URL);
   });
 
+  /* Destruction de l'application */
   afterEach(function () {
     destroyApp(application);
+  });
+
+  /* Toutes les méthodes asynchrones de type ember-helper peuvent être jouées d'affilées dans un beforeEach */
+  beforeEach(function () {
+    visit(INDEX_PAGE_URL);
+    click(INDEX_LANDING_TEXT_SELECTOR);
   });
 
   it('a1.0 peut visiter /', function () {
@@ -68,7 +76,8 @@ describe('Acceptance | a1 - Accéder à la plateforme pour démarrer un test', f
   });
 
   it('a1.1 la landing page contient un pitch de présentation', function () {
-    expect(findWithAssert('.first-page-hero__main-value-prop').text()).to.contains('Développez vos compétences numériques');
+    const $landingText = findWithAssert(INDEX_LANDING_TEXT_SELECTOR).text();
+    expect($landingText).to.contains('Développez vos compétences numériques');
   });
 
   it('a1.2 Sur la landing page, un lien pointant vers la page projet est présent dans les valeurs pix', function(){
