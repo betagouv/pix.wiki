@@ -5,6 +5,7 @@
 
 ## Build
 * [Conventions de nommage](Conventions-de-nommage)
+* [Standards CSS](Standards-css)
 * [Tests](Tests)
 * [Débogage](Debogage)
 * [Éditeurs de code](Editeurs-de-code)
