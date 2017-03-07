@@ -16,12 +16,71 @@ Nous respectons les conventions de nommage de la méthodologie CSS [BEM](http://
 
 Historiquement, le projet a été initié sans réelles conventions de nommage / structuration. Il est possible de trouver du code non-BEMifié. La bonne pratique est de BEMifier (dans la mesure du raisonnable / pragmatique) le CSS legacy.
 
+## Mobile First
+
+Pix doit permettre le plus possible aux gens qui le souhaitent d'utiliser la plateforme depuis un terminal mobile.
+
+Il est conseillé de privilégier une approche "mobile first", c'est-à-dire qui consiste à d'abord intégrer le design optimisé pour des terminaux mobiles, avant d'étendre / surcharger le style (via des _media queries CSS_) pour les autres types de support (tablettes en mode paysage ou ordinateurs).
+
+Les points de rupture considérés (ou _breakpoints_) sont : 
+
+* 600px (non-inclus) pour les mobiles exclusivement
+* à partir de 992px (inclus) pour les supports _desktop_
+
+Exemple d'intégration de style propre à un écran desktop : 
+
+```css
+@media (min-width: 992px) {
+  margin-bottom: 50px;
+  margin-left: auto;
+  margin-right: auto;
+}
+```
+
 ## Nesting
 
 Nous avons convenu d'utiliser la fonctionnalité nesting de classe CSS offerte par SaSS dans 2 cas : 
 
 - les media queries
 - les pseudo-classes
+
+Exemples pour les media queries :
+
+```css
+.feedback-panel__form {
+  width: 100%;
+
+  @media (min-width: 992px) {
+    width: 50%;
+  }
+}
+```
+
+Exemple de pseudo-classes :
+
+```css
+.result-item {
+  width: auto;
+  height: 80px;
+  border-radius: 5px;
+  border-color: $light-grey1;
+  background-color: #ffffff;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  margin-bottom: 10px;
+
+  &:hover {
+    box-shadow: none;
+    border: solid 2px #446eff;
+    transition: border-color 1s ease;
+  }
+
+  &:nth-last-child(1) {
+    margin-bottom: 20px;
+  }
+}
+```
+
+> Toute autre de forme de nesting est interdite !
 
 ## Vues et composants
 
@@ -61,3 +120,52 @@ Exemple de template pour le composant `feedback-panel`
   // contenu du composant feedback-panel
 </div>
 ```
+
+## Code style
+
+Les classes doivent être nommées en [kebab-case](http://wiki.c2.com/?KebabCase) :
+
+```css
+/* Good */
+.my-class {
+}
+
+/* Wrong */
+.MyClass {
+}
+
+.myClass {
+}
+
+.my_class {
+}
+```
+
+Le nombre d'espaces de décalage est 2.
+
+
+```css
+/* Good */
+.my-class {
+  padding: 10px;
+}
+
+/* Wrong */
+.my-class {
+    padding: 10px;
+}
+```
+
+Les classes doivent être définies à la ligne.
+
+```css
+/* Good */
+.my-class {
+  padding: 10px;
+}
+
+/* Wrong */
+.my-class { padding: 10px; }
+
+```
+
