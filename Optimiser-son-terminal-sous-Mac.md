@@ -1,4 +1,4 @@
-## Optimiser son environnement sous Mac
+## Instructions
 
 **Installer Homebrew**
 
