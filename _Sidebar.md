@@ -15,4 +15,4 @@
 * [Mise en production](Mise-en-production)
 
 ## Bonus
-* [Bash 4 Mac](Bash-4-mac)
+* [Optimiser son terminal (Mac)](Optimiser-son-terminal-sous-Mac)
