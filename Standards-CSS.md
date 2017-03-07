@@ -14,7 +14,37 @@ Les fichiers de styles doivent porter l'extension `.scss`.
 
 Nous respectons les conventions de nommage de la méthodologie CSS [BEM](http://getbem.com/).
 
-Historiquement, le projet a été initié sans réelles conventions de nommage / structuration. Il est possible de trouver du code non-BEMifié. La bonne pratique est de BEMifier (dans la mesure du raisonnable / pragmatique) le CSS legacy.
+> Historiquement, le projet a été initié sans réelles conventions de nommage / structuration. Il est possible de trouver du code non-BEMifié. La bonne pratique est de BEMifier (dans la mesure du raisonnable / pragmatique) le CSS legacy.
+
+```html
+<div class="feedback-panel__view feedback-panel__view--form">
+  <h3 class="feedback-panel__form-title">Signaler un problème</h3>
+
+  <div class="feedback-panel__form-description">
+    <p>PIX est à l’écoute de vos remarques pour améliorer les épreuves proposées #personnenestparfait.</p>
+    <p>Vous pouvez nous laisser votre adresse mail si vous le souhaitez. Vos coordonnées ne feront l’objet d’aucune transmission à des tiers.</p>
+  </div>
+
+  <div class="feedback-panel__form-wrapper">
+    <form class="feedback-panel__form">
+      <div class="feedback-panel__group">
+        {{input class="feedback-panel__field feedback-panel__field--email" type="text" value=email placeholder="Votre email (optionnel)"}}
+      </div>
+      <div class="feedback-panel__group">
+        {{textarea class="feedback-panel__field feedback-panel__field--content" value=content placeholder="Votre message" rows=6}}
+      </div>
+
+      {{#if error}}
+        <div class="alert alert-danger" role="alert">
+          {{error}}
+        </div>
+      {{/if}}
+      <button class="feedback-panel__button feedback-panel__button--send" {{action "sendFeedback"}}>Envoyer</button>
+      <button class="feedback-panel__button feedback-panel__button--cancel" {{action "cancelFeedback"}}>Annuler</button>
+    </form>
+  </div>
+</div>
+```
 
 ## Mobile First
 
