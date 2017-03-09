@@ -8,7 +8,6 @@
 * [Standards CSS](Standards-css)
 * [Tests](Tests)
 * [Débogage](Debogage)
-* [Éditeurs de code](Editeurs-de-code)
 
 ## Run
 * [Environnements](Environnements)
