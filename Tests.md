@@ -35,7 +35,7 @@ Ember.js permet de concevoir 3 types de tests :
 * [intégration](https://guides.emberjs.com/v2.11.0/testing/#toc_integration-tests) : pour vérifier le rendu et le comportement d'un composant
 * [acceptance](https://guides.emberjs.com/v2.11.0/testing/#toc_acceptance-tests) : pour jouer des scénarios end-to-end (E2E) dans des conditions au plus proches du réel
 
-### Tests unitaires
+#### Tests unitaires
 
 ```javascript
 import { expect } from 'chai';
@@ -81,7 +81,7 @@ describe('Unit | Component | feedback-panel', function () {
 
 ```
 
-### Tests d'intégration
+#### Tests d'intégration
 
 ```javascript
 import Ember from 'ember';
@@ -290,7 +290,7 @@ describe('Integration | Component | feedback-panel', function () {
 });
 ```
 
-### Tests d'acceptation
+#### Tests d'acceptation
 
 ```javascript
 /* On déclare explicitement les imports (même pour Mocha) pour faciliter la vie des IDE / Linters */
