@@ -30,6 +30,8 @@ Pour lancer un sous-ensemble défini de tests, on peut utiliser l'option `--filt
 
 Le filtrage peut se faire aussi directement au niveau des tests (plutôt que du CLI), grâce aux options Mocha [skip et only](https://mochajs.org/#inclusive-tests).
 
+La commande `ember exam` est strictement compatible avec `ember test`
+
 ### Typologies de tests
 
 Ember.js permet de concevoir 3 types de tests :
