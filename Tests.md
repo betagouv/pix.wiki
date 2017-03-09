@@ -4,9 +4,9 @@ Pix-Live
   * [Framework de tests](#framework-de-tests)
   * [Exécuter les tests](#ex-cuter-les-tests)
   * [Typologies de tests](#typologies-de-tests)
-  * [Tests unitaires](#tests-unitaires)
-  * [Tests d'intégration](#tests-d-int-gration)
-  * [Tests d'acceptation](#tests-d-acceptation)
+    + [Tests unitaires](#tests-unitaires)
+    + [Tests d'intégration](#tests-d-int-gration)
+    + [Tests d'acceptation](#tests-d-acceptation)
 
 
 ### Framework de tests
