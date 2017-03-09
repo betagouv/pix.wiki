@@ -34,11 +34,6 @@ Il est également possible de lancer les tests avec `ember exam`, commande stric
 
 Voir la [documentation](https://github.com/trentmwillis/ember-exam) d'ember-exam.
 
-La commande `ember exam` est strictement compatible avec `ember test`.
-
-En plus, elle permet de lancer d'autres options en plus de celle disponible avec `ember test`.
-
-Par exemple, elle permet de lancer
 
 ### Typologies de tests
 
