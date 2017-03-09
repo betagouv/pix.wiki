@@ -30,7 +30,7 @@ Pour lancer un sous-ensemble défini de tests, on peut utiliser l'option `--filt
 
 Le filtrage peut se faire aussi directement au niveau des tests (plutôt que du CLI), grâce aux options Mocha [skip et only](https://mochajs.org/#inclusive-tests).
 
-Il est également possible de lancer les tests avec `ember exam`, commande strictement compatible avec `ember test`, avec quelques options supplémentaires disponible. Par exemple, il est possible de lancer ses tests en parallèle.
+Il est également possible de lancer les tests avec `ember exam`, commande strictement compatible avec `ember test`, avec quelques options supplémentaires disponibles. Par exemple, il est possible de lancer ses tests en parallèle.
 
 Voir la [documentation](https://github.com/trentmwillis/ember-exam) d'ember-exam.
 
