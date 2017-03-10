@@ -118,13 +118,13 @@ Le template d'une route (a.k.a. "composant [de type] vue" ou _view component_) o
 
 ### Cas d'une page (ou view component)
 
-Dans le cas d'une vue, la balise classe respecte le format : "page <nom_de_la_page>-page".
+Dans le cas d'une vue, la balise classe respecte le format : "<nom_de_la_page>-page".
 
 Exemple de template pour la route `/index` : 
 
 ```js
 // templates/index.hbs
-<div class="page index-page">
+<div class="index-page">
   // contenu de la page/vue index
 </div>
 ```
@@ -133,7 +133,7 @@ Autre exemple de template pour la route `/projet` :
 
 ```js
 // templates/project.hbs
-<div class="page project-page">
+<div class="project-page">
   // contenu de la page/vue project
 </div>
 ```
