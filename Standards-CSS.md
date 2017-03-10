@@ -118,7 +118,7 @@ Le template d'une route (a.k.a. "composant [de type] vue" ou _view component_) o
 
 ### Cas d'une page (ou view component)
 
-Dans le cas d'une vue, la balise classe respecte le format : "<nom_de_la_page>-page".
+Dans le cas d'une vue, la balise classe respecte le format : "[nom_de_la_page]-page".
 
 Exemple de template pour la route `/index` : 
 
@@ -142,14 +142,7 @@ Autre exemple de template pour la route `/projet` :
 
 Dans le cas d'un composant, le nom de la classe est celui du fichier.
 
-Exemple de template pour le composant `feedback-panel`
-
-```js
-// templates/components/feedback-panel.hbs
-<div class="feedback-panel">
-  // contenu du composant feedback-panel
-</div>
-```
+Par ailleurs, nous avons convenu de ne pas avoir de classe englobante dans le template, mais d'utiliser, pour les composants, la propriété `Ember.Component#classNames`. Cela limite les `div` générées par Ember et a un impact positif sur : perfs, référencement et accessibilité.
 
 ## Code style
 
