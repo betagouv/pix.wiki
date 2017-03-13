@@ -76,4 +76,9 @@ Il existe 2 type de tests : les tests d'intégrations, qui testent l'API en "bo�
 Pour ces 2 raisons, nous tendons à écrire le plus possible de tests unitaires et le moins possible de tests d'intégration.
 
 
+#### Test unitaire
 
+Il s'agit de tester une seule fonction en complète isolation.
+
+ - il est parfois utile de stubber une fonction privée, même si elle ne se connecte pas à l'extérieur de l'application, pour éviter l'explosion combinatoire.
+ - on teste en général uniquement les fonctions publiques d'un module ES6
