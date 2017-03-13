@@ -2,7 +2,7 @@
 
 Nous préconisons l'usage de la propriété [`Ember.Component#classNames`](http://emberjs.com/api/classes/Ember.Component.html#property_classNames) qui permet d'assigner des classes CSS à l'élément HTML généré par Ember. Ce faisant, nous n'avons plus besoin de wrapper le composant dans un `<div class="...">`. De fait, le nombre d'éléments `<div>` s'en trouve réduit, ce qui est sain en terme de performance et de référencement (les pages bien structurées et performantes sont privilégiée par les moteurs d'indexation).
 
-Par ailleurs, quand l'élément HTML correspondant au composant ne doit pas être un `div` (ex : quand il s'agit d'un élément `header` ou `article`), nous préconisons d'utiliser la propriété [`Ember.Component#tagName`](http://emberjs.com/api/classes/Ember.Component.html#property_tagName), qui remplace le type de l'élément HTML généré par Ember.
+Par ailleurs, quand l'élément HTML correspondant au composant ne doit pas être un `div` (ex : quand il s'agit d'un élément `header` ou `article`), nous préconisons d'utiliser la propriété [`Ember.Component#tagName`](http://emberjs.com/api/classes/Ember.Component.html#property_tagName), qui remplace le type de l'élément HTML généré par Ember.
 
 ```javascript
 // app/components/feature-item.js
