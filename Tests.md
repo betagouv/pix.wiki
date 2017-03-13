@@ -40,11 +40,11 @@ Ember.js permet de concevoir 3 types de tests :
 * [intégration](https://guides.emberjs.com/v2.11.0/testing/#toc_integration-tests) : pour vérifier le rendu et le comportement d'un composant
 * [acceptance](https://guides.emberjs.com/v2.11.0/testing/#toc_acceptance-tests) : Bien que nommés "acceptance" par Ember il ne s'agit **pas** de vrais tests d'acceptances, bout-en-bout, qui vérifient toute la chaîne. Ces tests ont lieu avec un backend bouchonnés par Mirage, c'est donc la partie front uniquement qui est testée en "boîte noire".p
 Il servent à : 
-- vérifier l'accès aux routes,
-- vérifier les accès par URL,
-- vérifier les transitions,
-- vérifier que les composants communiquent bien entre eux,
-- les requêtes sortantes (par exemple : la sauvegarde d'une réponse par l'utilisateur)
+ - vérifier l'accès aux routes,
+ - vérifier les accès par URL,
+ - vérifier les transitions,
+ - vérifier que les composants communiquent bien entre eux,
+ - les requêtes sortantes (par exemple : la sauvegarde d'une réponse par l'utilisateur)
 
 
 
