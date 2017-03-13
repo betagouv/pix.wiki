@@ -1,4 +1,4 @@
-## Positional params
+## Éviter les Positional params
 
 Dans Ember.js, il existe une fonctionnalité [`positional params`](https://guides.emberjs.com/v2.11.0/components/passing-properties-to-a-component/#toc_positional-params), qui permet de ne pas avoir à déclarer la propriété assignée dans le template du composant parent.
 
