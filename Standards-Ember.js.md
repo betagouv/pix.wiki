@@ -17,8 +17,10 @@ export default Ember.Component.extend({
 </div>
 <div class="feature-item__title">{{feature.title}}</div>
 <div class="feature-item__description">{{feature.description}}</div>
+```
 
-// HTML généré
+```html
+<!-- HTML généré -->
 <article id="ember597" class="feature-item ember-view">
   <div class="feature-item__icon-container">
     <img src="images/icon-cafe.svg" class="feature-item__icon">
