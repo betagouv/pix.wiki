@@ -1,9 +1,12 @@
-
 - [Pix-Live](#pix-live)
   * [Framework de tests](#framework-de-tests)
   * [Exécuter les tests](#ex-cuter-les-tests)
   * [Typologies de tests](#typologies-de-tests)
 - [Pix-API](#pix-api)
+  * [Stratégie de tests](#strat-gie-de-tests)
+  * [Types de tests](#types-de-tests)
+    + [Test d'intégration](#test-d-int-gration)
+    + [Test unitaire](#test-unitaire)
 
 
 Pix-Live
