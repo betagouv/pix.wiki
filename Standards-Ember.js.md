@@ -7,11 +7,25 @@ Par ailleurs, quand l'élément HTML correspondant au composant ne doit pas êtr
 ```javascript
 // app/components/feature-item.js
 export default Ember.Component.extend({
-
   classNames: ['feature-item'],
   tagName: 'article'
-
 });
+
+// app/templates/feature-item.hbs
+<div class="feature-item__icon-container">
+  <img class="feature-item__icon" src="{{rootURL}}images/icon-{{feature.icon}}.svg">
+</div>
+<div class="feature-item__title">{{feature.title}}</div>
+<div class="feature-item__description">{{feature.description}}</div>
+
+// HTML généré
+<article id="ember597" class="feature-item ember-view">
+  <div class="feature-item__icon-container">
+    <img src="images/icon-cafe.svg" class="feature-item__icon">
+  </div>
+  <div class="feature-item__title">Vivez l’expérience PIX</div>
+  <div class="feature-item__description">Un parcours d’évaluation convivial, accessible et interactif.</div>
+</article>
 ```
 
 ## Éviter les Positional params
