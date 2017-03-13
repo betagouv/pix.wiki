@@ -1,3 +1,51 @@
+## Positional params
+
+Dans Ember.js, il existe une fonctionnalité [`positional params`](https://guides.emberjs.com/v2.11.0/components/passing-properties-to-a-component/#toc_positional-params), qui permet de ne pas avoir à déclarer la propriété assignée dans le template du composant parent.
+
+Si cette fonctionnalité peut paraître pratique a priori, dans la réalité nous avons rencontré plusieurs fois des problèmes, notamment pour les tests d'intégration. Depuis nous avons convenu de ne plus l'utiliser.
+
+```javascript
+// app/templates/feature-item.hbs
+<div class="feature-item__icon-container">
+  <img class="feature-item__icon" src="{{rootURL}}images/icon-{{feature.icon}}.svg">
+</div>
+<div class="feature-item__title">{{feature.title}}</div>
+<div class="feature-item__description">{{feature.description}}</div>
+
+/* ------------ */
+/* --- Good --- */
+/* ------------ */
+
+// app/components/feature-item.js
+export default Ember.Component.extend({
+  ...
+});
+
+// app/templates/feature-list.hbs
+{{#each features as |feature|}}
+  {{feature-item feature=feature}}
+{{/each}}
+
+/* ----------- */
+/* --- Bad --- */
+/* ----------- */
+
+const FeatureItem = Ember.Component.extend({
+  ...
+});
+
+FeatureItem.reopenClass({
+  positionalParams: ['feature']
+});
+
+export default FeatureItem;
+
+// app/templates/feature-list.hbs
+{{#each features as |feature|}}
+  {{feature-item feature}}
+{{/each}}
+```
+
 ## Constantes VS. Ember.Component#init()
 
 2 cas existent : 
