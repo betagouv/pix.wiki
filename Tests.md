@@ -36,10 +36,17 @@ Voir la [documentation](https://github.com/trentmwillis/ember-exam) d'ember-exam
 
 Ember.js permet de concevoir 3 types de tests :
 
-* [unitaires](https://guides.emberjs.com/v2.11.0/testing/#toc_unit-tests) : pour tout ce qui est computed properties, serializers, adapters, helpers, services
-* [intégration](https://guides.emberjs.com/v2.11.0/testing/#toc_integration-tests) : pour vérifier le rendu et le comportement d'un composant
+* [unitaires](https://guides.emberjs.com/v2.11.0/testing/#toc_unit-tests) : La définition d'un test unitaire est le test d'une fonction prise en complète isolation. Nous nous en servons pour :
+ - computed properties,
+ - serializers,   
+ - adapters,
+ - helpers,
+ - services,
+ - utils
+
+* [intégration](https://guides.emberjs.com/v2.11.0/testing/#toc_integration-tests) : pour vérifier le rendu et le comportement d'un composant.
 * [acceptance](https://guides.emberjs.com/v2.11.0/testing/#toc_acceptance-tests) : Bien que nommés "acceptance" par Ember il ne s'agit **pas** de vrais tests d'acceptances, bout-en-bout, qui vérifient toute la chaîne. Ces tests ont lieu avec un backend bouchonnés par Mirage, c'est donc la partie front uniquement qui est testée en "boîte noire".
-Il servent à : 
+Ils servent à : 
  - vérifier l'accès aux routes,
  - vérifier les accès par URL,
  - vérifier les transitions,
