@@ -3,9 +3,6 @@
   * [Framework de tests](#framework-de-tests)
   * [Exécuter les tests](#ex-cuter-les-tests)
   * [Typologies de tests](#typologies-de-tests)
-    + [Tests unitaires](#tests-unitaires)
-    + [Tests d'intégration](#tests-d-int-gration)
-    + [Tests d'acceptation](#tests-d-acceptation)
 - [Pix-API](#pix-api)
 
 
