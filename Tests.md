@@ -59,3 +59,21 @@ Ils servent à :
 
 Pix-API
 -------
+
+### Stratégie de tests
+
+Il existe 2 type de tests : les tests d'intégrations, qui testent l'API en "boîte noire", et les tests unitaires, qui testent chaque fonction en isolation.
+
+### Types de tests
+
+#### Test d'intégration
+
+**En écrire le moins possible, uniquement le cas nominal de votre story**. 
+
+ - Un test d'intégration requiert un setup important : mettre la base de données dans un état prédifini, couper les requêtes internet avec NockJS...
+ - Si on devait couvrir toutes les fonctionnalités avec les seuls tests d'intégration, nous ferions face à une explosion combinatoire du nombre de cas, en clair, quasi impossible de couvrir correctement l'application sans écrire des milliers de tests
+
+Pour ces 2 raisons, nous tendons à écrire le plus possible de tests unitaires et le moins possible de tests d'intégration.
+
+
+
