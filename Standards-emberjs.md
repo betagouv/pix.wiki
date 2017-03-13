@@ -1,0 +1,98 @@
+## Constantes VS. Ember.Component#init()
+
+2 cas existent : 
+
+1. la variable est une propriété du composant avec une affectation directe
+2. la variable n'est qu'un moyen / outil pour calculer un résultat ou une computed property
+
+Dans le cas #1, la valeur doit être directement assignée dans la fonction init() : 
+
+```javascript
+// app/components/feature-list.js
+import Ember from 'ember';
+
+export default Ember.Component.extend({
+
+  classNames: ['feature-list'],
+
+  init() {
+    this._super(...arguments);
+    this.features = [{
+      icon: 'cafe',
+      title: 'Vivez l’expérience PIX',
+      description: 'Un parcours d’évaluation convivial, accessible et interactif.'
+    }, {
+      icon: 'monde',
+      title: 'PIX est pour tout le monde',
+      description: 'Collégiens, lycéens, étudiants, professionnels, citoyens…'
+    }, {
+      icon: 'reference',
+      title: 'PIX est la référence',
+      description: 'La certification nationale de la culture numérique made in France au standard européen.'
+    }, {
+      icon: 'gratuit',
+      title: 'PIX est gratuit',
+      description: 'Entraînez-vous et progressez gratuitement à votre rythme avant d’être certifié.'
+    }];
+  }
+
+});
+```
+
+Dans le cas #2, la valeur est assignée à une constante, en dehors de la classe-composant, et n'est donc pas exposée publiquement (via le `export`) : 
+
+```javascript
+// app/components/result-item.js
+import Ember from 'ember';
+
+// Cette valeur n'est pas une propriété du composant
+const contentReference = {
+  ok: {
+    title: 'Réponse correcte',
+    color: '#30d5b0'
+  },
+  ko: {
+    title: 'Réponse incorrecte',
+    color: '#ff4600'
+  },
+  aband: {
+    title: 'Sans réponse',
+    color: '#3e4149'
+  },
+  partially: {
+    title: 'Réponse partielle',
+    color: '#ffffff',
+    custom: true
+  },
+  timedout: {
+    title: 'Temps dépassé',
+    color: '#ff0000'
+  },
+  default: {
+    title: 'Correction automatique en cours de développement ;)',
+    color: '#446eff'
+  }
+};
+
+// Cette valeur non plus n'est pas une propriété du composant
+const timeOutAfterRender = 1000;
+
+export default Ember.Component.extend({
+
+  didRender() {
+    this._super(...arguments);
+    Ember.run.debounce(this, function () {
+      $('[data-toggle="tooltip"]').tooltip();
+    }, timeOutAfterRender);
+  },
+
+  resultItemContent: Ember.computed('answer.result', function () {
+    if (!this.get('answer.result')) return;
+    return contentReference[this.get('answer.result')] || contentReference['default'];
+  }),
+
+  ...
+
+});
+
+```
