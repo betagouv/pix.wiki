@@ -23,12 +23,12 @@ export default Ember.Component.extend({
   name: null,
 
   // 7. déclaration des computed properties
-  message: Ember.computed('name', () => return _sayHello(this.get('name')))
+  message: Ember.computed('name', () => return _sayHello(this.get('name'))),
 
   // 8. Ember hooks
   init() {
     this.set('name', 'world');
-  }
+  },
 
   // 9. actions
   actions: {
