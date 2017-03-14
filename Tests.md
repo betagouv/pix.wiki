@@ -56,7 +56,12 @@ Ils servent à :
  - vérifier que les composants communiquent bien entre eux,
  - les requêtes sortantes (par exemple : la sauvegarde d'une réponse par l'utilisateur)
 
+### Précisions sur la rédaction de test
 
+Lorsqu'une fonction est testée avec de nombreux cas d'input, il est courant sur pix de créer un tableau avec tout les cas à tester. Dans le cas où les exemples d'input et output ne suffisent pas à comprendre le cas de test, il faudra rajouter un when dans le cas à tester.
+
+Exemple où le when n'a pas été nécessaire : 
+Exemple où le when a été nécessaire : 
 
 
 
