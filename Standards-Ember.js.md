@@ -24,7 +24,7 @@ export default Ember.Component.extend({
   // on s'autorise à ne utiliser la convention Ember pour ne pas nommer inutilement la dépendance
   session: Ember.inject.service(),
 
-  // 6. déclaration des propriétés
+  // 6. déclaration des propriétés : on explicite toutes les variables, même si on n'est en théorie pas obligé de les déclarer si leur valeur initiale est "null", comme ici
   name: null,
 
   // 7. déclaration des computed properties
