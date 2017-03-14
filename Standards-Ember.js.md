@@ -1,3 +1,8 @@
+- [Structure d'un composant](#structure-d-un-composant)
+- [Utiliser les propriétés `classNames` et `tagName`](#utiliser-les-propri-t-s--classnames--et--tagname-)
+- [Éviter les Positional params](#-viter-les-positional-params)
+- [Constantes VS. Ember.Component#init()](#constantes-vs-embercomponent-init--)
+
 ## Structure d'un composant
 
 ```javascript
