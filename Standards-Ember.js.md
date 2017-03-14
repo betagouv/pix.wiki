@@ -1,3 +1,45 @@
+## Structure d'un composant
+
+```javascript
+// 1. déclaration des imports
+import Ember from 'ember';
+
+// 2. déclaration des constantes (en capitales)
+const HELLO = 'Hello ';
+
+// 3. définition de fonctions utilitaires (au sein de la classe, préfixée par un '_' pour expliciter le fait que c'est une méthode privée non exposée)
+function _getMessage(name) {
+  return `${HELLO} ${name}!`;
+}
+
+// 4. déclaration du composant (directement dans l'export pour ne pas être tenté de réouvrir la classe)
+export default Ember.Component.extend({
+
+  // 5. injection de dépendances
+  // on s'autorise à ne utiliser la convention Ember pour ne pas nommer inutilement la dépendance
+  session: Ember.inject.service(),
+
+  // 6. déclaration des propriétés
+  name: null,
+
+  // 7. déclaration des computed properties
+  message: Ember.computed('name', () => return _sayHello(this.get('name')))
+
+  // 8. Ember hooks
+  init() {
+    this.set('name', 'world');
+  }
+
+  // 9. actions
+  actions: {
+    printMessage() {
+      console.log(this.get('message'));
+    }
+  }
+
+});
+```
+
 ## Utiliser les propriétés `classNames` et `tagName`
 
 Nous préconisons l'usage de la propriété [`Ember.Component#classNames`](http://emberjs.com/api/classes/Ember.Component.html#property_classNames) qui permet d'assigner des classes CSS à l'élément HTML généré par Ember. Ce faisant, nous n'avons plus besoin de wrapper le composant dans un `<div class="...">`. De fait, le nombre d'éléments `<div>` s'en trouve réduit, ce qui est sain en terme de performance et de référencement (les pages bien structurées et performantes sont privilégiée par les moteurs d'indexation).
