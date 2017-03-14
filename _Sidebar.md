@@ -6,7 +6,7 @@
 ## Build
 * [Conventions de nommage](Conventions-de-nommage)
 * [Standards CSS](Standards-css)
-* [Standards Ember.js](Standards-emberjs)
+* [Standards Ember.js](Standards-ember.js)
 * [Tests](Tests)
 * [Débogage](Debogage)
 
