@@ -63,9 +63,9 @@ Lorsqu'une fonction est testée avec de nombreux cas d'input, il est courant sur
  - les cas de tests ne sont pas assez explicites juste à la vue de l'input et l'output de la fonction
  - si un developpeur tiers ne comprend pas immédiatement le cas de test sans un when.
 
-Exemple où le when n'a pas été nécessaire : https://github.com/sgmap/pix/blob/dev/live/tests/unit/components/warning-time-page-test.js
+[Exemple où le when n'a pas été nécessaire](https://github.com/sgmap/pix/blob/dev/live/tests/unit/components/warning-time-page-test.js)
 
-Exemple où le when a été nécessaire : https://github.com/sgmap/pix/blob/dev/api/tests/unit/domain/services/solution-service-qroc_test.js
+[Exemple où le when a été nécessaire](https://github.com/sgmap/pix/blob/dev/api/tests/unit/domain/services/solution-service-qroc_test.js)
 
 
 Pix-API
