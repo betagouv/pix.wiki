@@ -59,7 +59,9 @@ Ils servent à :
 
 ### Précisions sur la rédaction de test
 
-Lorsqu'une fonction est testée avec de nombreux cas d'input, il est courant sur pix de créer un tableau avec tout les cas à tester. Dans le cas où les exemples d'input et output ne suffisent pas à comprendre le cas de test, il faudra rajouter un when dans le cas à tester. Il est nécessaire de rajouter le when dans la situation, où les cas de tests ne sont pas assez explicites juste à la vue de l'input et l'output de la fonction, mais aussi si un developpeur tiers ne comprend pas immédiatement le cas de test sans un when.
+Lorsqu'une fonction est testée avec de nombreux cas d'input, il est courant sur pix de créer un tableau avec tout les cas à tester. Dans le cas où les exemples d'input et output ne suffisent pas à comprendre le cas de test, il faudra rajouter un when dans le cas à tester. Il est nécessaire de rajouter le when dans la situation quand
+ - les cas de tests ne sont pas assez explicites juste à la vue de l'input et l'output de la fonction
+ - si un developpeur tiers ne comprend pas immédiatement le cas de test sans un when.
 
 Exemple où le when n'a pas été nécessaire : https://github.com/sgmap/pix/blob/dev/live/tests/unit/components/warning-time-page-test.js
 
