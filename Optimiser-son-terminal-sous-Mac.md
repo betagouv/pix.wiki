@@ -46,6 +46,14 @@ if [ -f $(brew --prefix)/etc/bash_completion ]; then
 fi
 ```
 
+> Si l'erreur `__git_ps1: command not found` apparaît, cela signifie que vous devez **réinstaller Git via Homebrew**, puis réinstaller bash-completion.
+> ```
+> $ brew uninstall bash-completion
+> $ brew install git
+> $ brew link --overwrite git
+> $ brew install bash-completion
+> ```
+
 **Redéfinir le Prompt Bash**
 
 Dans le fichier `~/.bash_profile`, ajouter le code suivant :
