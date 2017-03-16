@@ -14,5 +14,6 @@
 * [Environnements](Environnements)
 * [Mise en production](Mise-en-production)
 
-## Bonus
+## Misc
 * [Optimiser son terminal (Mac)](Optimiser-son-terminal-sous-Mac)
+* [Liens utiles](Liens-utiles)
