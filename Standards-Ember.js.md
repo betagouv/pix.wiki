@@ -21,21 +21,25 @@ function _getMessage(name) {
 export default Ember.Component.extend({
 
   // 5. injection de dépendances
-  // on s'autorise à ne utiliser la convention Ember pour ne pas nommer inutilement la dépendance
+  // on s'autorise à utiliser la convention Ember pour ne pas nommer inutilement la dépendance
   session: Ember.inject.service(),
 
-  // 6. déclaration des propriétés : on explicite toutes les variables, même si on n'est en théorie pas obligé de les déclarer si leur valeur initiale est "null", comme ici
+  // 6. définition des attributs du composants, ex : classNames, tagName, etc.
+  classNames: ['my-component'],
+  tagName: 'section',
+
+  // 7. déclaration des propriétés : on explicite toutes les variables, même si on n'est en théorie pas obligé de les déclarer si leur valeur initiale est "null", comme ici
   name: null,
 
-  // 7. déclaration des computed properties
+  // 8. déclaration des computed properties
   message: Ember.computed('name', () => return _sayHello(this.get('name'))),
 
-  // 8. Ember hooks
+  // 9. Ember hooks
   init() {
     this.set('name', 'world');
   },
 
-  // 9. actions
+  // 10. actions
   actions: {
     printMessage() {
       console.log(this.get('message'));
