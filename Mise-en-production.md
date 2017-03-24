@@ -8,7 +8,8 @@ Par ailleurs, de nombreux garde-fous peuplent les scripts de livraison, afin de 
 
 ## 5 étapes
 
-**1/** À la racine du projet (`~`), depuis la branche `dev`, exécuter la commande NPM `release-prepare`:
+**1/** Vérifier que les numeros de version des package.json sont à jour. 
+À la racine du projet (`~`), depuis la branche `dev`, exécuter la commande NPM `release-prepare`:
 
 ```
 $ npm run release:prepare
