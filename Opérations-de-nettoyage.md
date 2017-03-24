@@ -28,3 +28,12 @@ $ git push
 
 ## Nettoyage du serveur OVH (API)
 
+De la même façon que les répertoires s'accumulent sur gh-pages à chaque nouvelle feature-branch, les applications Dokku s'accumulent sur le serveur d'API. Avec le temps, toutes ces applications consomment inutilement des ressources qui peuvent manquer cruellement à la production (espace disque, RAM, CPU, threads, file descriptors, etc.).
+
+Et de même qu'il convient de supprimer régulièrement les fichiers de la branche gh-pages, il est sain de supprimer les applications Dokku obsolètes  : 
+
+```sh
+# depuis le serveur d'API
+$ dokku apps                              # pour avoir la liste des apps Dokku déployées
+$ dokku apps:destroy 123-foo-bar --force  # pour supprimer une app obsolète
+```
