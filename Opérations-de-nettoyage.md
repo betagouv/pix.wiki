@@ -2,10 +2,15 @@ Il est important de nettoyer régulièrement les ressources consommées / réser
 
 Le risque (jusqu'au déploiement de l'architecture v3) est tout simplement de **faire tomber la production**, par manque de ressources (espace disk, RAM, COPU, etc.).
 
-Le nettoyage se fait à 2 endroits : 
+Le nettoyage se fait à 3 endroits : 
 
+- sur les branches GitHub
 - sur GitHub Pages
 - sur le serveur d'API OVH
+
+## Nettoyage des branches GitHub
+
+Depuis l'interface de GitHub, se rendre sur la [page gestion des branches](https://github.com/sgmap/pix/branches) et fermer / supprimer les branches obsolètes.
 
 ## Nettoyage de GitHub Pages (front)
 
