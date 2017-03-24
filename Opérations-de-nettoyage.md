@@ -1,4 +1,4 @@
-Il est important de nettoyer régulièrement les ressources consommées / réservées par les _review apps_. 
+Il est important de nettoyer régulièrement les ressources consommées / réservées par les _review apps_ (RA). 
 
 Le risque (jusqu'au déploiement de l'architecture v3) est tout simplement de **faire tomber la production**, par manque de ressources (espace disk, RAM, COPU, etc.).
 
@@ -9,6 +9,22 @@ Le nettoyage se fait à 2 endroits :
 
 ## Nettoyage de GitHub Pages (front)
 
+Chaque RA donne lieu à la création d'un répertoire éponyme sur la branche `gh-pages`.
+
+> **Exemple :** soit la story dont l'identifiant de carte est #123 dans Trello et la feature branche Git associée "123-foo-bar", alors, au premier push sur GitHub, sur la branche [gh-pages](https://github.com/sgmap/pix/tree/gh-pages), un sous-répertoire `live/123-foo-bar` sera créée.
+
+Avec le temps, les sous-répertoires s'accumulent, ce qui peut allonger le temps de récupération du checkout initial et entraver la navigation dans la branche (ex : en cas de problème de déploiement).
+
+La manipulation de nettoyage consiste à régulièrement supprimé les répertoires de RA qui ne sont plus utilisés (i.e. dont la branche a été mergée sur dev & close)
+
+```sh
+$ git checkout gh-pages
+$ git pull
+$ rm -rf 123-foo-bar
+$ git add .
+$ git commit -m "Remove deprecated review app 123-foo-bar"
+$ git push
+```
 
 ## Nettoyage du serveur OVH (API)
 
