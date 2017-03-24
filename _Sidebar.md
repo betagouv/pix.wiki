@@ -16,5 +16,5 @@
 
 ## Misc
 * [Optimiser son terminal (Mac)](Optimiser-son-terminal-sous-Mac)
-* [Nettoyer l'infra](Nettoyer-l-infra)
+* [Opérations de nettoyage](Opérations-de-nettoyage)
 * [Liens utiles](Liens-utiles)
