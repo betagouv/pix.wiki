@@ -9,20 +9,18 @@ Nous utilisons plusieurs outils de collaboration :
 GitHub
 ------
 
-GitHub est la plateforme sur laquelle nous hébergeons le [code source du projet](https://github.com/sgmap/pix-live).
+GitHub est la plateforme sur laquelle nous hébergeons le [code source du projet](https://github.com/sgmap/pix).
 
 Celui-ci est distribué en Open Source sous [licence AGPL-3.0](https://github.com/sgmap/pix-live/blob/master/LICENSE.AGPL.md).
 
 Nous respectons le [GitHub Flow](https://guides.github.com/introduction/flow/), avec la branche master comme branche de référence du code source en production.
 
-Pour l'utiliser, il suffit de posséder un compte GitHub et de forker le projet. Ou bien demander à un membre de l'équipe (ex : @jbuget, @bdavidxyz ou @jilljenn) de nous ajouter à l'organisation / projet GitHub.
+Pour l'utiliser, il suffit de posséder un compte GitHub et de forker le projet. Ou bien demander à un membre de l'équipe (ex : @jbuget, @yojecode, @MBrandone ou @jilljenn) de nous ajouter à l'organisation / projet GitHub.
 
 Trello
 ------
 
 Trello est l'outil que nous utilisons pour gérer le [Product Backlog](https://trello.com/b/PEjrDe5i/product-backlog-du-projet-pix).
-
-Le workflow (avec la description des colonnes et les critères de passage des cartes / US) est défini sur [cette page du Wiki](https://github.com/sgmap/pix-live/wiki/Trello-%E2%80%93-Kanban).
 
 Le board est privé. Seuls les membres de l'organisation peuvent le consulter.
 
@@ -52,8 +50,8 @@ Slack
 L'incubateur met à notre disposition une instance [Slack](https://startups-detat.slack.com/).
 
 Nous l'utilisons entre développeurs pour évoquer les sujets techniques via 2 channels : 
-- pix : visible de tout l'incubateur (avec, par voie de fesse, un potentiel nuisible pour les autres copains du SGMAP)
-- pix-internal : visible uniquement par ceux qui le veulent (le chan à privilégier)
+- startup-pix : visible uniquement par ceux qui le veulent (le chan à privilégier)
+- startup-pix-info : visible de tout l'incubateur (avec, par voie de fesse, un potentiel nuisible pour les autres copains du SGMAP)
 
 Pour l'utiliser, il faut disposer d'une adresse @beta.gouv.fr ou demander à un administrateur du SGAMP (ex : @MattiSG).
 
