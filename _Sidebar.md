@@ -6,6 +6,7 @@
 * [Product Backlog](Product-Backlog)
 
 ## Organisation
+* [Kanban-workflow](Workflow des stories)
 * [Outils & comptes](Outils-&-comptes)
 
 ## Technique
