@@ -1,6 +1,4 @@
-
-
-## De l'idée à la fonctionnalité en passant par la story 
+## De l'idée à la fonctionnalité (en passant par la story)
 
 1. **To be discussed** : idées / notes / sujets / fonctionnalités à discuter et creuser
 2. **Declared** : idées ou fonctionnalités converties en stories (non finalisées)
@@ -15,7 +13,7 @@
 11. **Ready 4 Prod.** : stories validées et prêtes à être mises en production
 12. **Done** : 
 
-## Definition(s) of Done
+## Critères de transition a.k.a. Definitions of Done (DoD)
 
 - **To be discussed** ➞ **Declared** :
   * l'idée ou la fonctionnalité à l'origine de la story a été débattue entre experts métier
