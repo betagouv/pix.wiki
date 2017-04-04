@@ -1,5 +1,6 @@
 ## De l'idée à la fonctionnalité (en passant par la story)
 
+[[https://github.com/sgmap/pix/blob/gh-pages/wiki/images/pix-workflow.png|alt=Workflow de développement]]
 
 
 1. **To be discussed** : idées / notes / sujets / fonctionnalités à discuter et creuser
