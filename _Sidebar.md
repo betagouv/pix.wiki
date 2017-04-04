@@ -6,7 +6,7 @@
 * [Product Backlog](Product-Backlog)
 
 ## Organisation
-* [L'équipe](L-equipe)
+* [L'équipe](L%27équipe)
 * [Workflow de développement](Development-workflow)
 * [Outils & comptes](Outils-&-comptes)
 
