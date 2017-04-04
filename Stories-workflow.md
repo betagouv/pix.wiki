@@ -1,5 +1,7 @@
 ## De l'idée à la fonctionnalité (en passant par la story)
 
+
+
 1. **To be discussed** : idées / notes / sujets / fonctionnalités à discuter et creuser
 2. **Declared** : idées ou fonctionnalités converties en stories (non finalisées)
 3. **Defined** : 
