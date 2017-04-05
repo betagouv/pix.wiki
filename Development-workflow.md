@@ -3,20 +3,20 @@
 [[https://github.com/sgmap/pix/blob/gh-pages/wiki/images/pix-workflow.png|alt=Workflow de développement]]
 
 
-| Titre               | Description                                                                   |
-| ------------------- | ----------------------------------------------------------------------------- |
-| To be discussed     | Idée ou sujet à creuser/penser/discuter                                       |
-| Declared            | L'idée a donné lieu à un draft de story, qu'il faut encore affiner/challenger |
-| Defined             | La story a été (r)affinée et se fait plus concrète                            |
-| Atelier UX/UI       | La story peut être soumise/discutée avec l'équipe UX/UI                       |
-| Backlog             | La story peut être soumise/discutée avec l'équipe de dev                      |
-| Ready 4 Dev.        | La story est prête à être développée par les devs                             |
-| Doing               | La story est en cours de développement                                        |
-| Func. Review        | La story devient fonctionnalité et peut être revue fonctionnellement          |
-| Tech. Review        | Le code associé à la fonctionnalité peut être revu techniquement              |
-| Deployed on Staging | La fonctionnalité a été revue avec succès et peut être déployée sur staging   |
-| Ready 4 Prod.       | La fonctionnalité a été revue et peut être déployée en production             |
-| Done                | La fonctionnalité a été déployée avec succès en production                    |
+| Titre                   | Description                                                                   |
+| ----------------------- | ----------------------------------------------------------------------------- |
+| **To be discussed**     | Idée ou sujet à creuser/penser/discuter                                       |
+| **Declared**            | L'idée a donné lieu à un draft de story, qu'il faut encore affiner/challenger |
+| **Defined**             | La story a été (r)affinée et se fait plus concrète                            |
+| **Atelier UX/UI**       | La story peut être soumise/discutée avec l'équipe UX/UI                       |
+| **Backlog**             | La story peut être soumise/discutée avec l'équipe de dev                      |
+| **Ready 4 Dev.**        | La story est prête à être développée par les devs                             |
+| **Doing**               | La story est en cours de développement                                        |
+| **Func. Review**        | La story devient fonctionnalité et peut être revue fonctionnellement          |
+| **Tech. Review**        | Le code associé à la fonctionnalité peut être revu techniquement              |
+| **Deployed on Staging** | La fonctionnalité a été revue avec succès et peut être déployée sur staging   |
+| **Ready 4 Prod.**       | La fonctionnalité a été revue et peut être déployée en production             |
+| **Done**                | La fonctionnalité a été déployée avec succès en production                    |
 
 
 ## Critères de transition a.k.a. Definitions of Done (DoD)
