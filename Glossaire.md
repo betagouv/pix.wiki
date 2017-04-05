@@ -6,7 +6,7 @@ Le fait de partager et pratiquer rigoureusement un langage commun permet de faci
 
 Par ailleurs, ça permet d'avoir un code logiciel qui colle au plus proche du métier, et donc plus concret, précis et maintenable.
 
-## Inspiré du référentiel européen de compétences numériques (DIGCOMP 2.0)
+## Inspiré du référentiel européen de compétences numériques
 
 L'anglais est aujourd'hui la langue de référence dans le développement logiciel. Bien que PIX soit une plateforme française, historiquement pensée pour le marché francophone, nous avons fait le choix de respecter ce standard et d'utiliser l'anglais comme langue du code.
 
