@@ -1,13 +1,14 @@
-Pix est conçu et réalisé par une dizaine de professionnels de tout bord (responsables de la Fonction Publique, chercheurs, enseignants, développeurs, designers, etc.) qui ont en commun la volonté de "donner envie à nos concitoyens de se former au Numérique".
+Pix est conçu et réalisé par une douzaine de professionnels de tout bord (responsables de la Fonction Publique, chercheurs, enseignants, développeurs, designers, etc.) qui ont en commun la volonté de "donner envie à nos concitoyens de se former au Numérique".
 
-Au sein de cette Équipe Produit, on peut dissocier deux sous-équipes : 
+Ces personnes appartiennent à l'un des 3 groupes ci-dessous : 
 
-- l'équipe contributeurs
+- l'équipe épreuves
 - l'équipe développeurs
+- les autres contributeurs  
 
-## L'équipe contributeurs
+## L'équipe épreuves
 
-Le but de "l'équipe contributeurs" est de concevoir, rédiger et publier les épreuves (i.e. les questions) et les tests proposés aux usagers de Pix.
+Le but de "l'équipe épreuves" est de concevoir, rédiger et publier les épreuves (i.e. les questions) et les tests proposés aux usagers de Pix.
 
 Notre approche d'évaluation des compétences numériques ("tester des savoir-faire, pas des savoirs") rend cette entreprise souvent longue et compliquée.
 
@@ -15,6 +16,16 @@ Pour y parvenir, nous pouvons compter sur la participation et l'implication d'un
 
 ## L'équipe développeurs
 
-Le but de "l'équipe développeurs" est de concevoir, réaliser et mettre à disposition du plus grand nombre la plateforme logicielle Pix.
+Le but de "l'équipe développeurs" est de concevoir, réaliser et mettre à disposition la plateforme Pix pour les usagers.
 
-Elle est constituée de 5 développeurs (_Project Maintainers_).
+Elle est constituée de 5 membres principaux, qu'on pourrait qualifié de _core team_ (ou _core maintainers_ dans GitHub) : 
+
+- 1 lead developer, garant de la vision technique de la plateforme et de plein d'autres trucs
+- 3 développeurs agiles full stack (ops, db, api, Web, intégration de l'UI), responsables du code, des outils et des process de développement
+- 1 développeur, spécifiquement dédié aux [tests adaptatifs](https://en.wikipedia.org/wiki/Computerized_adaptive_testing)
+
+## Les autres contributeurs
+
+Régulièrement, nous faisons appel à d'autres personnes expertes ou référentes dans leur domaine respectif pour nous aider à faire de Pix une plateforme de qualité et à forte valeur ajoutée pour le plus grand nombre : UX/UI, sécurité, accessibilité, contribution aux épreuves, community management, etc.
+
+Nous pensons que les meilleures idées viennent du plus grand nombre. Nous pensons que Pix aura d'autant plus de valeur et d'impact pour les français (et par extension, les francophones) si nous le construisons ensemble. Nous vous invitons donc à nous proposer vos services ou nous soumettre vos Pull Requests, que nous serons heureux d'intégrer au projet :-)
