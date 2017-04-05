@@ -3,6 +3,8 @@
 * [Liens utiles](Liens-utiles)
 
 ## Produit
+* [Vision Produit](Vision-Produit)
+* [Manifeste Produit](Manifeste-Produit)
 * [Product Backlog](Product-Backlog)
 
 ## Organisation
