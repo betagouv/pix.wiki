@@ -6,7 +6,7 @@
 * [Vision Produit](Vision-Produit)
 * [Manifeste Produit](Manifeste-Produit)
 * [Product Backlog](Product-Backlog)
-* [Glossaire et modèle métier](Glossaire-et-modèle-métier)
+* [Glossaire](Glossaire)
 
 ## Organisation
 * [L'équipe](L%27Équipe)
