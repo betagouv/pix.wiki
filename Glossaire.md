@@ -1,3 +1,19 @@
+## De l'important de définir et utiliser un Langage Commun
+
+Dans la veine de l'approche de développement logiciel DDD ([Domain Driven Design](https://en.wikipedia.org/wiki/Domain-driven_design)) mise en oeuvre dans le projet, nous avons établi un [Langage Commun](http://institut-agile.fr/ubiquitous.html) (ou _langage omniprésent_), partagé et utiliser par chacun des membres de l'Équipe (développeurs, éditeurs, contributeurs).
+
+Le fait de partager et pratiquer rigoureusement un langage commun permet de faciliter les échanges et la réflexion tout en évitant les erreurs d'interprétation / communication entre les membres de l'équipe, tout rôle confondu.
+
+Par ailleurs, ça permet d'avoir un code logiciel qui colle au plus proche du métier, et donc plus concret, précis et maintenable.
+
+## Inspiré du référentiel européen de compétences numériques (DIGCOMP 2.0)
+
+L'anglais est aujourd'hui la langue de référence dans le développement logiciel. Bien que PIX soit une plateforme française, historiquement pensée pour le marché francophone, nous avons fait le choix de respecter ce standard et d'utiliser l'anglais comme langue du code.
+
+Afin de traduire au mieux les concepts métier manipulés, nous reprenons autant que possible les mots et définitions du [référentiel DIGCOMP](https://ec.europa.eu/jrc/en/publication/eur-scientific-and-technical-research-reports/digcomp-20-digital-competence-framework-citizens-update-phase-1-conceptual-reference-model).
+
+## Dictionnaire
+
 | Concept           | Traduction  | Description                                                                                               |
 | ----------------- | ----------- | --------------------------------------------------------------------------------------------------------- |
 | **Acquis**        | Skill       | Un Acquis est un savoir-faire validé et obtenu par l'Usager pour une Epreuve donnée le couvrant           |
