@@ -4,7 +4,7 @@ Ces personnes appartiennent à l'un des 3 groupes ci-dessous :
 
 - l'équipe épreuves
 - l'équipe développeurs
-- les autres contributeurs  
+- la communauté
 
 ## L'équipe épreuves
 
@@ -24,7 +24,7 @@ Elle est constituée de 5 membres principaux, qu'on pourrait qualifié de _core 
 - 3 développeurs agiles full stack (ops, db, api, Web, intégration de l'UI), responsables du code, des outils et des process de développement
 - 1 développeur, spécifiquement dédié aux [tests adaptatifs](https://en.wikipedia.org/wiki/Computerized_adaptive_testing)
 
-## Les autres contributeurs
+## Les autres contributeurs de la communauté
 
 Régulièrement, nous faisons appel à d'autres personnes expertes ou référentes dans leur domaine respectif pour nous aider à faire de Pix une plateforme de qualité et à forte valeur ajoutée pour le plus grand nombre : UX/UI, sécurité, accessibilité, contribution aux épreuves, community management, etc.
 
