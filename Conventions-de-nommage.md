@@ -14,7 +14,7 @@
 
 ### Format
 
-Le format à respecter est le suivant : `[#<PR_ID>] [<TAG>] <DESCRIPTION>`, ex : "[#123] [FEATURE] Création de compte"
+Le format à respecter est le suivant : `[#<PR_ID>] [<TAG>] <DESCRIPTION> (US-<US_ID>).`, ex : "[#123] [FEATURE] Création de compte (US-987)."
 
 ### PR_ID
 
@@ -31,3 +31,7 @@ Le fait d'utiliser le PR_ID plutôt que le numéro de story – pour rappel, gé
 | CLEANUP | PR relative à du refactoring                           |
 | INFRA   | PR relative à du code technique / d'infra              |
 | DOC     | PR relative à de la documentation                      |
+
+### US_ID
+
+US_ID correspond à l'identifiant unique de la story dans le Product Backlog, généré et géré par Trello.
