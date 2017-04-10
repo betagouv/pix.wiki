@@ -20,7 +20,7 @@ Chaque RA donne lieu à la création d'un répertoire éponyme sur la branche `g
 
 Avec le temps, les sous-répertoires s'accumulent, ce qui peut allonger le temps de récupération du checkout initial et entraver la navigation dans la branche (ex : en cas de problème de déploiement).
 
-La manipulation de nettoyage consiste à régulièrement supprimé les répertoires de RA qui ne sont plus utilisés (i.e. dont la branche a été mergée sur dev & close)
+La manipulation de nettoyage consiste à régulièrement supprimer les répertoires de RA qui ne sont plus utilisés (i.e. dont la branche a été mergée sur dev & close)
 
 ```sh
 $ git checkout gh-pages
