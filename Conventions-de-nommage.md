@@ -32,6 +32,14 @@ Le fait d'utiliser le PR_ID plutôt que le numéro de story – pour rappel, gé
 | INFRA   | PR relative à du code technique / d'infra              |
 | DOC     | PR relative à de la documentation                      |
 
+### DESCRIPTION
+
+La description de l'US doit être en français, car il s'agit d'un produit francophone et qu'on souhaite que les gens, même loin de l'informatique, s'intéressent à notre CHANGELOG.
+
 ### US_ID
 
 US_ID correspond à l'identifiant unique de la story dans le Product Backlog, généré et géré par Trello.
+
+## Nommage des commits Git
+
+Les messages de commit doivent être rédigés en anglais (décision d'équipe du 27/04/2017).
