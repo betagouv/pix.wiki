@@ -55,4 +55,4 @@ Cette commande merge la branche `dev` sur `master` et taggue (cf. tags GitHub) l
 
 **5/** Vérifier que l'application est bien déployée et opérationnelle, puis mettre à jour le numéro de version (via une PR).
 
-**6/** Faire un nettoyage de l'infra (GitHub, Dokku, OVH). Voir la partie [Nettoyage de l'infra](https://github.com/sgmap/pix/wiki/Op%C3%A9rations-de-nettoyage)
+**6/** Faire un nettoyage de l'infra (GitHub, Dokku, OVH). Voir la partie [Nettoyage de l'infra](https://github.com/sgmap/pix/wiki/Op%C3%A9rations-de-nettoyage).
