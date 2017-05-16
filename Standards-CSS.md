@@ -125,13 +125,13 @@ Exemple de pseudo-classes :
   height: 80px;
   border-radius: 5px;
   border-color: $light-grey1;
-  background-color: #ffffff;
+  background-color: white;
   box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
   margin-bottom: 10px;
 
   &:hover {
     box-shadow: none;
-    border: solid 2px #446eff;
+    border: solid 2px dogder-blue;
     transition: border-color 1s ease;
   }
 
