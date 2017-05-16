@@ -82,11 +82,20 @@ $porcelain-grey: #f2f3f4;
 Exemple d'utilisation: 
 
 ```css
-.result-item__item-line {
-  width: 2px;
-  height: 61px;
-  border: solid 1.5px $alto-grey-light;
-  margin-left: 22px;
+.app-footer {
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-around;
+  background-color: $porcelain-grey;
+
+  @media (min-width: 992px) {
+    flex-direction: row;
+    justify-content: space-around;
+    margin: 0 auto;
+    height: 150px;
+  }
 }
 ```
 ## Nesting
