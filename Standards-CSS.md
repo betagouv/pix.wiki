@@ -70,8 +70,8 @@ Exemple d'intégration de style propre à un écran desktop :
 
 ## Palette de couleur
 
-Toutes les couleurs utilisées sont définies dans la palette de couleur exclusivement.
-A ce titre, toutes les couleurs sont déclarées et appelées par un nom qui les décrit au mieux en se basant sur ceux fournit [ici](http://chir.ag/projects/name-that-color) et [ici](http://www.colorhexa.com/).
+Nous avons opté pour indexer toutes les couleurs du projet par des noms explicites qui les décrivent au mieux en se basant sur ceux fournit [ici](http://chir.ag/projects/name-that-color) et [ici](http://www.colorhexa.com/).
+Ainsi chaque couleur utilisée est exclusivement déclarée dans notre palette de couleur.
 
 Exemple de déclaration:
 
