@@ -54,7 +54,8 @@ Il est conseillé de privilégier une approche "mobile first", c'est-à-dire qui
 
 Les points de rupture considérés (ou _breakpoints_) sont : 
 
-* 600px (non-inclus) pour les mobiles exclusivement
+* en dessous de 768px (non-inclus) pour les mobiles exclusivement
+* à partir de 768px (inclus) pour les tablettes
 * à partir de 992px (inclus) pour les supports _desktop_
 
 Exemple d'intégration de style propre à un écran desktop : 
@@ -67,6 +68,27 @@ Exemple d'intégration de style propre à un écran desktop :
 }
 ```
 
+## Palette de couleur
+
+Toutes les couleurs utilisées sont définies dans la palette de couleur exclusivement.
+A ce titre, toutes les couleurs sont déclarées et appelées par un nom qui les décrit au mieux en se basant sur ceux fournit ici et ici.
+
+Exemple de déclaration:
+
+```css
+$porcelain-grey: #f2f3f4;
+```
+
+Exemple d'utilisation: 
+
+```css
+.result-item__item-line {
+  width: 2px;
+  height: 61px;
+  border: solid 1.5px $alto-grey-light;
+  margin-left: 22px;
+}
+```
 ## Nesting
 
 Nous avons convenu d'utiliser la fonctionnalité nesting de classe CSS offerte par SaSS dans 2 cas : 
