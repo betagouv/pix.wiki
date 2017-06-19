@@ -18,7 +18,7 @@ Le framework de test par défaut proposé par Ember.js est QUnit.
 
 Nous estimons que ce framework est aujourd'hui dépassé et en retard en termes de communauté, fonctionnalités, intégrations support et évolution, par rapport à d'autres frameworks tels que Jasmine ou [Mocha](https://mochajs.org). C'est pourquoi nous avons fait le choix de le remplacer par ce dernier, considéré comme la référence dans l'écosystème JS depuis plusieurs années (un exploit dans le monde JS!).
 
-Le remplacement de QUnit par Mocha s'est faite grâce au plugin [ember-cli-mocha](https://github.com/ember-cli/ember-cli-mocha/).
+Le remplacement de QUnit par Mocha s'est fait grâce au plugin [ember-cli-mocha](https://github.com/ember-cli/ember-cli-mocha/).
 
 ### Exécuter les tests
 
@@ -40,33 +40,32 @@ Voir la [documentation](https://github.com/trentmwillis/ember-exam) d'ember-exam
 Ember.js permet de concevoir 3 types de tests :
 
 * [unitaires](https://guides.emberjs.com/v2.11.0/testing/#toc_unit-tests) : La définition d'un test unitaire est le test d'une fonction prise en complète isolation. Nous nous en servons pour :
- - computed properties,
- - serializers,   
- - adapters,
- - helpers,
- - services,
- - utils
+  - computed properties,
+  - serializers,   
+  - adapters,
+  - helpers,
+  - services,
+  - utils
 
 * [intégration](https://guides.emberjs.com/v2.11.0/testing/#toc_integration-tests) : pour vérifier le rendu et le comportement d'un composant.
 
 * [acceptance](https://guides.emberjs.com/v2.11.0/testing/#toc_acceptance-tests) : Bien que nommés "acceptance" par Ember il ne s'agit **pas** de vrais tests d'acceptances, bout-en-bout, qui vérifient toute la chaîne. Ces tests ont lieu avec un backend bouchonnés par Mirage, c'est donc la partie front uniquement qui est testée en "boîte noire".
 Ils servent à : 
- - vérifier l'accès aux routes,
- - vérifier les accès par URL,
- - vérifier les transitions,
- - vérifier que les composants communiquent bien entre eux,
- - les requêtes sortantes (par exemple : la sauvegarde d'une réponse par l'utilisateur)
+  - vérifier l'accès aux routes,
+  - vérifier les accès par URL,
+  - vérifier les transitions,
+  - vérifier que les composants communiquent bien entre eux,
+  - les requêtes sortantes (par exemple : la sauvegarde d'une réponse par l'utilisateur)
 
 ### Précisions sur la rédaction de test
 
 Lorsqu'une fonction est testée avec de nombreux cas d'input, il est courant sur pix de créer un tableau avec tout les cas à tester. Dans le cas où les exemples d'input et output ne suffisent pas à comprendre le cas de test, il faudra rajouter un when dans le cas à tester. Il est nécessaire de rajouter le when dans la situation quand
  - les cas de tests ne sont pas assez explicites juste à la vue de l'input et l'output de la fonction
- - si un developpeur tiers ne comprend pas immédiatement le cas de test sans un when.
+ - si un développeur tiers ne comprend pas immédiatement le cas de test sans un when.
 
 [Exemple où le when n'a pas été nécessaire](https://github.com/sgmap/pix/blob/dev/live/tests/unit/components/warning-time-page-test.js)
 
 [Exemple où le when a été nécessaire](https://github.com/sgmap/pix/blob/dev/api/tests/unit/domain/services/solution-service-qroc_test.js)
-
 
 Pix-API
 -------
@@ -81,7 +80,7 @@ Il existe 2 type de tests : les tests d'intégrations, qui testent l'API en "bo�
 
 **En écrire le moins possible, uniquement le cas nominal de votre story**. 
 
- - Un test d'intégration requiert un setup important : mettre la base de données dans un état prédifini, couper les requêtes internet avec NockJS...
+ - Un test d'intégration requiert un setup important : mettre la base de données dans un état prédéfini, couper les requêtes internet avec NockJS...
  - Si on devait couvrir toutes les fonctionnalités avec les seuls tests d'intégration, nous ferions face à une explosion combinatoire du nombre de cas, en clair, quasi impossible de couvrir correctement l'application sans écrire des milliers de tests
 
 Pour ces 2 raisons, nous tendons à écrire le plus possible de tests unitaires et le moins possible de tests d'intégration.
