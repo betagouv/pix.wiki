@@ -57,6 +57,19 @@ Ils servent à :
   - vérifier que les composants communiquent bien entre eux,
   - les requêtes sortantes (par exemple : la sauvegarde d'une réponse par l'utilisateur)
 
+### Déboguer les tests
+
+Il est toujours possible de déboguer les tests uniquement avec des `console.log` bien placé – mais ça devient assez vite limitant.
+
+Heureusement tous les tests peuvent s'exécuter dans un navigateur web – ce qui donne accès aux outils de déboguage web habituels. Pour cela, il suffit d'ouvrir l'URL en haut de la console Testem dans un navigateur.
+
+Cela permet de :
+
+- Utiliser des **`console.log`** _(tous tests)_ : les logs seront affichés dans la console Testem (pour phantom) ou dans le navigateur web.
+- Utiliser le **débogueur du navigateur** _(tous tests)_ : ouvrir l'onglet "Sources" de la console de développement, et placer des _breakpoints_ dans le test – puis recharger la page pour relancer les tests.
+- Utiliser l'**inspecteur web** _(tests de composants)_ : rajouter `return new Ember.RSVP.Promise()` dans un test de composant permet d'utiliser l'inspecteur web du navigateur pour inspecter le DOM du composant.
+- Utiliser l'**Inspecteur Ember** _(tests d'acceptance)_ : rajouter `return pauseTest()` dans un test d'acceptance permet d'utiliser le navigateur pour inspecter l'application en live. On peut même utiliser l'[Inspecteur Ember](https://guides.emberjs.com/v2.13.0/ember-inspector/) pour observer l'état des composants et des modèles.
+
 ### Précisions sur la rédaction de test
 
 Lorsqu'une fonction est testée avec de nombreux cas d'input, il est courant sur pix de créer un tableau avec tout les cas à tester. Dans le cas où les exemples d'input et output ne suffisent pas à comprendre le cas de test, il faudra rajouter un when dans le cas à tester. Il est nécessaire de rajouter le when dans la situation quand
