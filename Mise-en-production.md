@@ -6,7 +6,7 @@ Elle se résume à exécuter 3 commandes NPM dédiées, et éditer le fichier CH
 
 Par ailleurs, de nombreux garde-fous peuplent les scripts de livraison, afin de limiter les risques d'erreur lors de la procédure de mise en production.
 
-## 6 étapes
+## 7 étapes
 
 **1/** Vérifier que les **numéros de version des package.json sont à jour**. 
 
