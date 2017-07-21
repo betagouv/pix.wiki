@@ -4,9 +4,9 @@ Une question qu'on nous pose souvent est la suivante :
 
 > "Quelle est la signification de l'acronyme PIX ?"
 
-La réponse est qu'il n'existe pas (pour le moment) de signification.
+La réponse est qu'il ne s'agit pas d'un acronyme.
 
-Le nom PIX a vu le jour en même temps que l'idée de la plateforme, lors de la semaine de _Design Thinking_ à l'origine du projet (avril 2016).
+Le nom PIX a vu le jour en même temps que l'idée de la plateforme, lors de la semaine de _Design Thinking_ à l'origine du projet (mars 2016).
 
 Le terme "PIX" a été retenu pour les raisons – subjectives – suivantes :
 
