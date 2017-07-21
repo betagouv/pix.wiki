@@ -16,7 +16,7 @@ Afin de traduire au mieux les concepts métier manipulés, nous reprenons autant
 
 | Concept           | Traduction  | Description                                                                                               |
 | ----------------- | ----------- | --------------------------------------------------------------------------------------------------------- |
-| **Acquis**        | Skill       | Un Acquis est un savoir-faire validé et obtenu par l'Usager pour une Epreuve donnée le couvrant           |
+| **Acquis**        | Skill       | Un Acquis est un savoir-faire, un savoir, ou la capacité à identifier un enjeu, validé et obtenu par l'Usager pour une Epreuve donnée le couvrant           |
 | **Béta-testeur**  | Follower    | Un Béta-testeur est l'email d'un Usager inscrit à la Communauté PIX                                       |
 | **Compétence**    | Competence  | Une Compétence est un sous-ensemble d'un Domaine référencé dans le DIGCOMP                                |
 | **Domaine**       | Area        | Un Domaine (de compétence) est un ensemble (parmi 5) de Compétences numériques référencé dans le DIGCOMP  |
