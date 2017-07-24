@@ -2,6 +2,7 @@
   * [Framework de tests](#framework-de-tests)
   * [Exécuter les tests](#ex-cuter-les-tests)
   * [Typologies de tests](#typologies-de-tests)
+  * [Déboguer les tests](#déboguer-les-tests)
 - [Pix-API](#pix-api)
   * [Stratégie de tests](#strat-gie-de-tests)
   * [Types de tests](#types-de-tests)
@@ -67,7 +68,7 @@ Cela permet de :
 
 - Utiliser des **`console.log`** _(tous tests)_ : les logs seront affichés dans la console Testem (pour phantom) ou dans le navigateur web.
 - Utiliser le **débogueur du navigateur** _(tous tests)_ : ouvrir l'onglet "Sources" de la console de développement, et placer des _breakpoints_ dans le test – puis recharger la page pour relancer les tests.
-- Utiliser l'**inspecteur web** _(tests de composants)_ : rajouter `return new Ember.RSVP.Promise()` dans un test de composant permet d'utiliser l'inspecteur web du navigateur pour inspecter le DOM du composant.
+- Utiliser l'**inspecteur web** _(tests de composants)_ : rajouter `return new Ember.RSVP.Promise(function(){});` dans un test de composant permet d'utiliser l'inspecteur web du navigateur pour inspecter le DOM du composant.
 - Utiliser l'**Inspecteur Ember** _(tests d'acceptance)_ : rajouter `return pauseTest()` dans un test d'acceptance permet d'utiliser le navigateur pour inspecter l'application en live. On peut même utiliser l'[Inspecteur Ember](https://guides.emberjs.com/v2.13.0/ember-inspector/) pour observer l'état des composants et des modèles.
 
 ### Précisions sur la rédaction de test
