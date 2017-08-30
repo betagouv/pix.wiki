@@ -6,11 +6,9 @@ Elle se résume à exécuter 3 commandes NPM dédiées, et éditer le fichier CH
 
 Par ailleurs, de nombreux garde-fous peuplent les scripts de livraison, afin de limiter les risques d'erreur lors de la procédure de mise en production.
 
-## 7 étapes
+## 6 étapes
 
-**1/** Vérifier que les **numéros de version des package.json sont à jour**. 
-
-À la racine du projet (`~`), depuis la branche `dev`, exécuter la commande NPM `release-prepare`:
+**1/** À la racine du projet (`~`), depuis la branche `dev`, exécuter la commande NPM `release-prepare`:
 
 ```
 $ npm run release:prepare
@@ -53,12 +51,10 @@ Cette commande merge la branche `dev` sur `master` et taggue (cf. tags GitHub) l
 
 ---
 
-**5/** Vérifier que l'application est bien déployée et opérationnelle, puis mettre à jour le numéro de version (via une PR).
-
-**6/** Mettre à jour l'environnement de `preview` utilisé par les producteurs d'épreuves, lancer la commande NPM :
+**5/** Mettre à jour l'environnement de `preview` utilisé par les producteurs d'épreuves, lancer la commande NPM :
 
 ```
 $ npm run preview:update
 ```
 
-**7/** Faire un nettoyage de l'infra (GitHub, Dokku, OVH). Voir la partie [Nettoyage de l'infra](https://github.com/sgmap/pix/wiki/Op%C3%A9rations-de-nettoyage).
+**6/** Faire un nettoyage de l'infra (GitHub, Dokku, OVH). Voir la partie [Nettoyage de l'infra](https://github.com/sgmap/pix/wiki/Op%C3%A9rations-de-nettoyage).
