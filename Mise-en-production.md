@@ -28,6 +28,7 @@ Cette commande récupère toutes les modifications sur la branche `dev`, créée
 - [#208](https://github.com/sgmap/pix/pull/208) [FEATURE] Ajout de la validation automatique des questions de type QROCm-depsco 
 - [#219](https://github.com/sgmap/pix/pull/219) [DOC] Mise à jour de la procédure d'installation dans le README
 ```
+
 NB: l'idéal serait de créer un milestone correspondant à la version de la release et y ajouter les PR concernées avant de d'éditer le CHANGELOG.
 ---
 
