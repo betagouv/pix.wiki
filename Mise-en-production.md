@@ -30,6 +30,7 @@ Cette commande récupère toutes les modifications sur la branche `dev`, créée
 ```
 
 NB: l'idéal serait de créer un milestone correspondant à la version de la release et y ajouter les PR concernées avant de d'éditer le CHANGELOG.
+
 ---
 
 **3/** Exécuter la commande NPM `release-perform` : 
