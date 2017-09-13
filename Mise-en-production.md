@@ -8,10 +8,10 @@ Par ailleurs, de nombreux garde-fous peuplent les scripts de livraison, afin de 
 
 ## 6 étapes
 
-**1/** À la racine du projet (`~`), depuis la branche `dev`, exécuter la commande NPM `release-prepare`:
+**1/** À la racine du projet (`~`), depuis la branche `dev`, exécuter la commande NPM `release-prepare` avec la version à mettre à jour `minor| major | patch`:
 
 ```
-$ npm run release:prepare
+$ npm run release:prepare <version>
 ```
 
 Cette commande récupère toutes les modifications sur la branche `dev`, créée une nouvelle branche de release (ex : "release-4.0.0") et se place dessus.
@@ -28,7 +28,7 @@ Cette commande récupère toutes les modifications sur la branche `dev`, créée
 - [#208](https://github.com/sgmap/pix/pull/208) [FEATURE] Ajout de la validation automatique des questions de type QROCm-depsco 
 - [#219](https://github.com/sgmap/pix/pull/219) [DOC] Mise à jour de la procédure d'installation dans le README
 ```
-
+NB: l'idéal serait de créer un milestone correspondant à la version de la release et y ajouter les PR concernées avant de d'éditer le CHANGELOG.
 ---
 
 **3/** Exécuter la commande NPM `release-perform` : 
