@@ -8,7 +8,7 @@ La mise en maintenance est déclenchée *manuellement* par l'équipe de dév.
 
 Techniquement, la solution mise en oeuvre est faite exclusivement côté Nginx.
 
-Chaque serveur Nginx est configuré de telle façon que s'il détecte la présence d'un fichier `/../maintenance_on.html`, alors la page en question est retournée avec un code retour 503 (pour non-indexation par les moteurs de recherche).
+Chaque serveur Nginx est configuré de telle façon que s'il détecte la présence d'un fichier `/var/www/pix/maintenance_on.html`, alors la page en question est retournée avec un code retour 503 (pour non-indexation par les moteurs de recherche).
 
 La désactivation du mode maintenance se fait en renommant le fichier `maintenance_on.html` en `maintenance_off.html`.
 
