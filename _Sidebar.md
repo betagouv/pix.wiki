@@ -24,3 +24,4 @@
 * [Mise en production](Mise-en-production)
 * [Optimiser son terminal (Mac)](Optimiser-son-terminal-sous-Mac)
 * [Opérations de nettoyage](Opérations-de-nettoyage)
+* [Mode maintenance](Mode-maintenance)
