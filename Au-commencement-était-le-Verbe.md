@@ -8,7 +8,7 @@ La réponse est qu'il ne s'agit pas d'un acronyme.
 
 Le nom PIX a vu le jour en même temps que l'idée de la plateforme, lors de la semaine de _Design Thinking_ à l'origine du projet (mars 2016).
 
-Le terme "PIX" a été retenu pour les raisons – subjectives – suivantes :
+Le terme "Pix" a été retenu pour les raisons – subjectives – suivantes :
 
 - "pix" = "picture" ➞ une image des compétences numériques de quelqu'un à un moment donné
 - "pix" = "pixel" ➞ univers du numérique
@@ -18,34 +18,33 @@ Le terme "PIX" a été retenu pour les raisons – subjectives – suivantes :
 
 Autre question à l'origine de nombreux débats et autres doutes existentiels.
 
-> Comment doit-on écrire "PIX" ?
+> Comment doit-on écrire "Pix" ?
 
 la réponse est "ça dépend".
 
-### "PIX" = nom de la plateforme
+### "Pix" = nom de la plateforme et du projet
 
-On utilise l'écriture "PIX" pour évoquer le produit, la plateforme, le concept.
-
-```
-"Je travaille sur PIX."
-"Je me suis inscrit à PIX."
-"PIX est un projet révolutionnaire."
-```
-
-**Remarque** : "PIX" est assimilé et utilisé comme un nom propre, et non un nom commun. Ainsi parle-t-on de "PIX" ou "du projet PIX", ex : "je me suis inscrit sur PIX" ; mais on ne doit pas dire "le PIX" ou autre forme contracté ex : "je me suis inscrit au PIX".
-
-### "Pix" = points de compétence
-
-On utilise l'écriture "Pix" pour évoquer les points de compétences acquis.
+On utilise l'écriture "Pix" pour évoquer le produit, la plateforme, le concept.
 
 ```
-"Félicitations, vous avez gagné 12 Pix."
-"Bonjour, je m'appelle Jérémy et j'ai 450 Pix !"
+"Je travaille sur Pix."
+"Je me suis inscrit à Pix."
+"Pix est un projet révolutionnaire."
 ```
 
-### "pix" = logo ou module de code
+**Remarque** : "Pix" est assimilé et utilisé comme un nom propre, et non un nom commun. Ainsi parle-t-on de "Pix" ou "du projet Pix", ex : "je me suis inscrit sur Pix" ; mais on ne doit pas dire "le Pix" ou autre forme contracté ex : "je me suis inscrit au Pix".
 
-Enfin, l'écriture "pix" est utilisée dans le logo ou dans le code (ex : nommage des modules).
+### "pix" = points de compétence, logo ou module de code
+
+On utilise l'écriture "pix" pour évoquer les points de compétences acquis.
+
+```
+"Félicitations, vous avez gagné 12 pix."
+"Bonjour, je m'appelle Jérémy et j'ai 450 pix !"
+```
+
+L'écriture "pix" est aussi utilisée dans le logo ou dans le code (ex : nommage des modules).
+
 
 
 
