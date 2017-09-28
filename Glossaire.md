@@ -23,8 +23,8 @@ Afin de traduire au mieux les concepts métier manipulés, nous reprenons autant
 | **Épreuve**       | Challenge   | Une Épreuve est une question posée aux Usager dans le cadre d'un Test pour valider un ou plusieurs Acquis ; il peut prendre la forme d'un défi. |
 | **Étiquette**     | Tag         | Une Étiquette est un qualificatif associé à une Épreuve permettant de la rattacher à des Formations       |
 | **Évaluation**    | Assessment  | Une Évaluation est une aggrégation de Réponses d'un Usager pour un Test donné                             |
-| **Réponse**       | Answer      | Une Réponse est une valeur saisie par un Usager pour une Épreuve donnée                                   |
 | **Organisation**  | Organization | Une Organisation est un (compte) utilisateur spécial représentant un établissement de l'Enseignement (SCO ou SUP) ou une Entreprise |
+| **Réponse**       | Answer      | Une Réponse est une valeur saisie par un Usager pour une Épreuve donnée                                   |
 | **Signalement**   | Feedback    | Un Signalement est un commentaire soumis par un Usager portant sur une Épreuve donnée                     |
 | **Solution**      | Solution    | Une Solution est une (ou plusieurs) valeur(s) acceptable(s) et attendue(s) pour une Épreuve donnée        |
 | **Test**          | Course      | Un Test est un regroupement (manuel ou automatique) d'Épreuves                                            |
