@@ -4,6 +4,8 @@ Le mode maintenance est disponible sur l'environnement de production uniquement.
 
 Il consiste à retourner, pour tout appel à l'API ou à l'application, une même page HTML statique dédiée.
 
+[[/images/maintenance_mode.png|Capture d'écran de la page de maintenance]]
+
 La mise en maintenance est déclenchée *manuellement* par l'équipe de dév.
 
 Techniquement, la solution mise en oeuvre est faite exclusivement côté Nginx.
