@@ -1,4 +1,4 @@
-## De l'important de définir et utiliser un Langage Commun
+## De l'importance de définir et utiliser un Langage Commun
 
 Dans la veine de l'approche de développement logiciel DDD ([Domain Driven Design](https://en.wikipedia.org/wiki/Domain-driven_design)) mise en oeuvre dans le projet, nous avons établi un [Langage Commun](http://institut-agile.fr/ubiquitous.html) (ou _langage omniprésent_), partagé et utiliser par chacun des membres de l'Équipe (développeurs, éditeurs, contributeurs).
 
