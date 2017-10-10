@@ -14,6 +14,7 @@
 - Donner la clef pix-deploy à la nouvelle personne, à mettre dans son `~/.ssh`
 - Faire un `chmod 600` sur cette clef
 - Donner le fichier `ovh.sh` et `vault_password` dans le dossier du repository de l'infra pix
+- Éditer le fichier `inventories/pix-production/group_vars/base/vault.yml`et y ajouter le nouvel utilisateur
 
 
 ### Accès à la machine de staging
