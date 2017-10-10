@@ -1,9 +1,3 @@
-    Mettre les clés privées / publiques pix_deploy(.pub) dans le répertoire ~/.ssh
-    Ajouter la clé privée pix_deploy au SSH Agent (ssh-add etc.)
-    Récupérer les sources de l'infra : https://github.com/pix-fr/infra
-    Mettre les fichiers vault_password et ovh.sh dans le projet infra
-    Faire un "source ovh.sh" depuis le répertoire du projet infra
-
 
 ### Orga Github
 - ajouter la personne à l'orga Pix-fr
@@ -35,4 +29,3 @@
 - Installer les dépendances avec `pip install -r requirements.txt`
 - Sourcer `ovh.sh` et tester que la connexion openstack marche avec `openstack server list`
 - Tester que ansible fonction fonctionne avec `ansible --inventory inventories/pix-production -m ping all`
-- 
