@@ -1,4 +1,9 @@
-# Préconditions pour la mise en prod
+    Mettre les clés privées / publiques pix_deploy(.pub) dans le répertoire ~/.ssh
+    Ajouter la clé privée pix_deploy au SSH Agent (ssh-add etc.)
+    Récupérer les sources de l'infra : https://github.com/pix-fr/infra
+    Mettre les fichiers vault_password et ovh.sh dans le projet infra
+    Faire un "source ovh.sh" depuis le répertoire du projet infra
+
 
 ### Orga Github
 - ajouter la personne à l'orga Pix-fr
@@ -10,16 +15,24 @@
 - ajouter la clef SSH dans l'agent SSH avec `ssh-add`
 - vérifier que le remote du repository pix est en SSH (sinon le changer)
 
-### Accès aux machines
-- Donner la clef pix-deploy à la nouvelle personne
-- Donner le fichier `ovh.sh`
+### Accès aux machines de Prod
+- Faire transmettre le mail secret avec tous les identifiants et passwords
+- Donner la clef pix-deploy à la nouvelle personne, à mettre dans son `~/.ssh`
+- Faire un `chmod 600` sur cette clef
+- Donner le fichier `ovh.sh` et `vault_password` dans le dossier du repository de l'infra pix
+
+
+### Accès à la machine de staging
+- ????
 
 ### Ansible
-- avoir installé `python3-benv` (sous Debian/Ubuntu)
+- avoir installé `python3-benv python3-dev` (sous Debian/Ubuntu)
 - créer un virtualenv `python3 -m venv venv`
 - sourcer le virtualenv avec `source venv/ bin/activate`
+- sourcer `ovh.sh` (voir [Accès aux machines de Prod]())
 - On constate qu'un petit `(venv)` est ajouté au début du prompt shell
 - Etre sur que pip est à jour avec `pip install --upgrade pip`
-- Installer ansible avec `pip install ansible`
-
-
+- Installer les dépendances avec `pip install -r requirements.txt`
+- Sourcer `ovh.sh` et tester que la connexion openstack marche avec `openstack server list`
+- Tester que ansible fonction fonctionne avec `ansible --inventory inventories/pix-production -m ping all`
+- 
