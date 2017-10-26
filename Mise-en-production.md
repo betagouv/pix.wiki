@@ -6,7 +6,7 @@ Elle se résume à exécuter 3 commandes NPM dédiées, et éditer le fichier CH
 
 Par ailleurs, de nombreux garde-fous peuplent les scripts de livraison, afin de limiter les risques d'erreur lors de la procédure de mise en production.
 
-## 6 étapes
+## 7 étapes
 
 **1/** À la racine du projet (`~`), depuis la branche `dev`, exécuter la commande NPM `release-prepare` avec la version à mettre à jour `minor| major | patch`:
 
