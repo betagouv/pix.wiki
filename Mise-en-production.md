@@ -16,9 +16,14 @@ $ npm run release:prepare <version>
 
 Cette commande récupère toutes les modifications sur la branche `dev`, créée une nouvelle branche de release (ex : "release-4.0.0") et se place dessus.
 
+
 ---
 
-**2/** Éditer le fichier ~/CHANGELOG.md pour ajouter la nouvelle section correspondant aux modifications de code embarquées dans la release, comme dans l'exemple ci-desous :
+**2/** Ajouter un milestone sur github avec le numéro de version et ajouter les PR qui vont être embarquées.
+
+---
+
+**3/** Éditer le fichier ~/CHANGELOG.md pour ajouter la nouvelle section correspondant aux modifications de code embarquées dans la release, comme dans l'exemple ci-desous : (vous pouvez utilisez les PR Closed du milestone créé au dessus)
 
 ```
 ## 3.0.0 (03/01/2017)
@@ -28,12 +33,9 @@ Cette commande récupère toutes les modifications sur la branche `dev`, créée
 - [#208](https://github.com/sgmap/pix/pull/208) [FEATURE] Ajout de la validation automatique des questions de type QROCm-depsco 
 - [#219](https://github.com/sgmap/pix/pull/219) [DOC] Mise à jour de la procédure d'installation dans le README
 ```
-
-NB: l'idéal serait de créer un milestone correspondant à la version de la release et y ajouter les PR concernées avant de d'éditer le CHANGELOG.
-
 ---
 
-**3/** Exécuter la commande NPM `release-perform` : 
+**4/** Exécuter la commande NPM `release-perform` : 
  
 ```
 $ npm run release:perform
@@ -43,7 +45,7 @@ Cette commande pousse les modifications apportées au fichier CHANGELOG (et seul
 
 ---
 
-**4/** Exécuter la commande NPM `release-publish` : 
+**5/** Exécuter la commande NPM `release-publish` : 
  
 ```
 $ npm run release:publish
@@ -53,10 +55,10 @@ Cette commande merge la branche `dev` sur `master` et taggue (cf. tags GitHub) l
 
 ---
 
-**5/** Mettre à jour l'environnement de `preview` utilisé par les producteurs d'épreuves, lancer la commande NPM :
+**6/** Mettre à jour l'environnement de `preview` utilisé par les producteurs d'épreuves, lancer la commande NPM :
 
 ```
 $ npm run preview:update
 ```
 
-**6/** Faire un nettoyage de l'infra (GitHub, Dokku, OVH). Voir la partie [Nettoyage de l'infra](https://github.com/sgmap/pix/wiki/Op%C3%A9rations-de-nettoyage).
+**7/** Faire un nettoyage de l'infra (GitHub, Dokku, OVH). Voir la partie [Nettoyage de l'infra](https://github.com/sgmap/pix/wiki/Op%C3%A9rations-de-nettoyage).
