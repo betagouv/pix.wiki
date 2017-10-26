@@ -23,7 +23,7 @@ Cette commande récupère toutes les modifications sur la branche `dev`, créée
 
 ---
 
-**3/** Éditer le fichier ~/CHANGELOG.md pour ajouter la nouvelle section correspondant aux modifications de code embarquées dans la release, comme dans l'exemple ci-desous : (vous pouvez utilisez les PR Closed du milestone créé au dessus)
+**3/** Éditer le fichier ~/CHANGELOG.md pour ajouter la nouvelle section correspondant aux modifications de code embarquées dans la release, comme dans l'exemple ci-desous : (vous pouvez utiliser les PR Closed du milestone créé au dessus)
 
 ```
 ## 3.0.0 (03/01/2017)
