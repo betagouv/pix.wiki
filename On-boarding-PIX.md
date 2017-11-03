@@ -23,7 +23,7 @@
 ### Ansible
 - avoir installé `python3-venv python3-dev` (sous Debian/Ubuntu)
 - créer un virtualenv `python3 -m venv venv`
-- sourcer le virtualenv avec `source venv/ bin/activate`
+- sourcer le virtualenv avec `source venv/bin/activate`
 - sourcer `ovh.sh` (voir [Accès aux machines de Prod]())
 - On constate qu'un petit `(venv)` est ajouté au début du prompt shell
 - Etre sur que pip est à jour avec `pip install --upgrade pip`
