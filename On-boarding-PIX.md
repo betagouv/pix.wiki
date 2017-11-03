@@ -11,7 +11,7 @@
 
 ### Accès aux machines de Prod
 - Faire transmettre le mail secret avec tous les identifiants et passwords
-- Donner la clef pix-deploy à la nouvelle personne, à mettre dans son `~/.ssh`
+- Donner la clef pix-deploy à la nouvelle personne, à mettre dans son `~/.ssh` et la mettre dans l'agent avec `ssh-add`
 - Faire un `chmod 600` sur cette clef
 - Donner le fichier `ovh.sh` et `vault_password` dans le dossier du repository de l'infra pix
 - Éditer le fichier `inventories/pix-production/group_vars/base/vault.yml`et y ajouter le nouvel utilisateur
