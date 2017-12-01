@@ -62,3 +62,5 @@ $ npm run preview:update
 ```
 
 **7/** Faire un nettoyage de l'infra (GitHub, Dokku, OVH). Voir la partie [Nettoyage de l'infra](https://github.com/sgmap/pix/wiki/Op%C3%A9rations-de-nettoyage).
+
+**8/** Mettre à jour la colonne "Ready for Prod" dans le board Trello du Sprint 
