@@ -1,7 +1,7 @@
 ## Pix
   * Production ~ https://pix.beta.gouv.fr
-  * Staging ~ http://staging.pix.beta.gouv.fr
-  * Review app ~ http://\<branch-name\>.pix.beta.gouv.fr
+  * Staging ~ http://staging.pix-dev.ovh
+  * Review app ~ http://\<branch-name\>.pix-dev.ovh
 
 ## Usine logicielle
 * GitHub ~ https://github.com/sgmap/pix
