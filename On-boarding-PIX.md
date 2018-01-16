@@ -30,3 +30,8 @@
 - Installer les dépendances avec `pip install -r requirements.txt`
 - Sourcer `ovh.sh` et tester que la connexion openstack marche avec `openstack server list`
 - Tester que ansible fonction fonctionne avec `ansible --inventory inventories/pix-production -m ping all`
+
+### Vagrant
+- Installer VirtualBox : https://www.virtualbox.org/wiki/Downloads
+- Installer Vagrant : https://www.vagrantup.com/downloads.html
+- Installer le plugin `vagrant-disksize` : `vagrant plugin install vagrant-disksize`
