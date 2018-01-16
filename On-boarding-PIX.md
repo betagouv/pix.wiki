@@ -32,6 +32,10 @@
 - Tester que ansible fonction fonctionne avec `ansible --inventory inventories/pix-production -m ping all`
 
 ### Vagrant
+Vagrant est utilisé pour créer une machine virtuelle et tester les development en local.
+
 - Installer VirtualBox : https://www.virtualbox.org/wiki/Downloads
 - Installer Vagrant : https://www.vagrantup.com/downloads.html
+- Vérifier que Vagrant est installé : `vagrant --version`
 - Installer le plugin `vagrant-disksize` : `vagrant plugin install vagrant-disksize`
+- Vérifier que le plugin est installé : `vagrant plugin list`
