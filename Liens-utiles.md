@@ -4,7 +4,7 @@
   * Review app ~ http://\<branch-name\>.pix-dev.ovh
 
 ## Usine logicielle
-* GitHub ~ https://github.com/sgmap/pix
+* GitHub ~ https://github.com/betagouv/pix
 * CircleCI ~ https://circleci.com/gh/sgmap/pix
 
 ## Gestion de produit
