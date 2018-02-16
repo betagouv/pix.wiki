@@ -20,7 +20,7 @@ Afin de traduire au mieux les concepts métier manipulés, nous reprenons autant
 | **Béta-testeur**  | Follower    | Un Béta-testeur est l'email d'un Usager inscrit à la Communauté PIX                                       |
 | **Compétence**    | Competence  | Une Compétence est un sous-ensemble d'un Domaine référencé dans DIGCOMP                                |
 | **Domaine**       | Area        | Un Domaine (de compétence) est un ensemble (parmi 5) de Compétences numériques référencé dans le DIGCOMP  |
-| **Épreuve**       | Challenge   | Une Épreuve est une question posée aux Usager dans le cadre d'un Test pour valider un ou plusieurs Acquis ; il peut prendre la forme d'un défi. |
+| **Épreuve**       | Challenge   | Une Épreuve est une question posée aux Usager dans le cadre d'un Test pour valider un ou plusieurs Acquis ; elle peut prendre la forme d'un défi. |
 | **Étiquette**     | Tag         | Une Étiquette est un qualificatif associé à une Épreuve permettant de la rattacher à des Formations       |
 | **Évaluation**    | Assessment  | Une Évaluation est une aggrégation de Réponses d'un Usager pour un Test donné                             |
 | **Organisation**  | Organization | Une Organisation est un (compte) utilisateur spécial représentant un établissement de l'Enseignement (SCO ou SUP) ou une Entreprise |
